@@ -1,0 +1,8488 @@
+{
+  "schemaVersion": 1,
+  "id": "hero-campus-futurista-04",
+  "name": "Campus Tecnológico Futurista — 3 Torres y 3 Puentes Aéreos",
+  "code": "ST-HERO-04",
+  "client": "SERAFTECH SpA — Vitrina Microsoft Store",
+  "location": "Providencia, Santiago",
+  "author": "SERAFTECH Arquitectura BIM",
+  "units": "m",
+  "createdAt": "2026-12-25T15:19:43.469Z",
+  "updatedAt": "2026-12-25T15:19:43.496Z",
+  "materials": [
+    {
+      "id": "mat-concrete",
+      "name": "Hormigón Armado H25",
+      "category": "concrete",
+      "colorHex": "#94A3B8",
+      "roughness": 0.85,
+      "metalness": 0.05,
+      "opacity": 1,
+      "hatchPattern": "concrete",
+      "densityKgM3": 2400,
+      "thermalConductivityWmK": 1.63,
+      "embodiedCarbonKgCo2PerKg": 0.13,
+      "fireResistanceMin": 120
+    },
+    {
+      "id": "mat-stucco",
+      "name": "Estuco Exterior Blanco",
+      "category": "finish",
+      "colorHex": "#E5E7EB",
+      "roughness": 0.8,
+      "metalness": 0.02,
+      "opacity": 1,
+      "hatchPattern": "diagonal",
+      "densityKgM3": 1800,
+      "thermalConductivityWmK": 1.4,
+      "embodiedCarbonKgCo2PerKg": 0.16,
+      "fireResistanceMin": 30
+    },
+    {
+      "id": "mat-brick",
+      "name": "Albañilería Ladrillo Fiscal",
+      "category": "masonry",
+      "colorHex": "#B45309",
+      "roughness": 0.9,
+      "metalness": 0.02,
+      "opacity": 1,
+      "hatchPattern": "brick",
+      "densityKgM3": 1750,
+      "thermalConductivityWmK": 0.8,
+      "embodiedCarbonKgCo2PerKg": 0.22,
+      "fireResistanceMin": 120
+    },
+    {
+      "id": "mat-drywall",
+      "name": "Tabique Yeso-Cartón (Volcometal)",
+      "category": "drywall",
+      "colorHex": "#D1D5DB",
+      "roughness": 0.82,
+      "metalness": 0.05,
+      "opacity": 1,
+      "hatchPattern": "cross",
+      "densityKgM3": 850,
+      "thermalConductivityWmK": 0.26,
+      "embodiedCarbonKgCo2PerKg": 0.38,
+      "fireResistanceMin": 30
+    },
+    {
+      "id": "mat-wood",
+      "name": "Madera Roble Natural",
+      "category": "wood",
+      "colorHex": "#92400E",
+      "roughness": 0.65,
+      "metalness": 0.04,
+      "opacity": 1,
+      "hatchPattern": "diagonal",
+      "densityKgM3": 720,
+      "thermalConductivityWmK": 0.15,
+      "embodiedCarbonKgCo2PerKg": 0.31,
+      "fireResistanceMin": 30
+    },
+    {
+      "id": "mat-steel",
+      "name": "Acero Estructural Pintado",
+      "category": "steel",
+      "colorHex": "#334155",
+      "roughness": 0.35,
+      "metalness": 0.78,
+      "opacity": 1,
+      "hatchPattern": "solid",
+      "densityKgM3": 7850,
+      "thermalConductivityWmK": 50,
+      "embodiedCarbonKgCo2PerKg": 1.85,
+      "fireResistanceMin": 15
+    },
+    {
+      "id": "mat-glass",
+      "name": "Vidrio Termopanel DVH",
+      "category": "glass",
+      "colorHex": "#38BDF8",
+      "roughness": 0.08,
+      "metalness": 0.15,
+      "opacity": 0.38,
+      "hatchPattern": "none",
+      "densityKgM3": 2500,
+      "thermalConductivityWmK": 0.14,
+      "embodiedCarbonKgCo2PerKg": 1.44,
+      "fireResistanceMin": 15
+    },
+    {
+      "id": "mat-roof",
+      "name": "Cubierta Zinc-Alum Grafito c/Aislación",
+      "category": "roofing",
+      "colorHex": "#1E293B",
+      "roughness": 0.42,
+      "metalness": 0.6,
+      "opacity": 1,
+      "hatchPattern": "diagonal",
+      "densityKgM3": 180,
+      "thermalConductivityWmK": 0.038,
+      "embodiedCarbonKgCo2PerKg": 1.45,
+      "fireResistanceMin": 30
+    },
+    {
+      "id": "mat-roof-flat",
+      "name": "Losa Cubierta Impermeabilizada c/Aislación",
+      "category": "roofing",
+      "colorHex": "#94A3B8",
+      "roughness": 0.85,
+      "metalness": 0.05,
+      "opacity": 1,
+      "hatchPattern": "concrete",
+      "densityKgM3": 1400,
+      "thermalConductivityWmK": 0.038,
+      "embodiedCarbonKgCo2PerKg": 0.18,
+      "fireResistanceMin": 120
+    },
+    {
+      "id": "mat-eifs",
+      "name": "Aislación Térmica EIFS",
+      "category": "insulation",
+      "colorHex": "#CBD5E1",
+      "roughness": 0.88,
+      "metalness": 0,
+      "opacity": 1,
+      "hatchPattern": "cross",
+      "densityKgM3": 30,
+      "thermalConductivityWmK": 0.038,
+      "embodiedCarbonKgCo2PerKg": 2.5,
+      "fireResistanceMin": 30
+    },
+    {
+      "id": "mat-stucco-white",
+      "name": "Estuco Arquitectónico Blanco Puro",
+      "category": "finish",
+      "colorHex": "#F8FAFC",
+      "roughness": 0.72,
+      "metalness": 0.02,
+      "opacity": 1,
+      "hatchPattern": "solid",
+      "densityKgM3": 1850,
+      "thermalConductivityWmK": 0.8,
+      "embodiedCarbonKgCo2PerKg": 0.14,
+      "fireResistanceMin": 90
+    },
+    {
+      "id": "mat-basalt-dark",
+      "name": "Hormigón Basalto Grafito Arquitectónico",
+      "category": "concrete",
+      "colorHex": "#1E293B",
+      "roughness": 0.62,
+      "metalness": 0.08,
+      "opacity": 1,
+      "hatchPattern": "concrete",
+      "densityKgM3": 2400,
+      "thermalConductivityWmK": 1.6,
+      "embodiedCarbonKgCo2PerKg": 0.13,
+      "fireResistanceMin": 180
+    },
+    {
+      "id": "mat-cedar-warm",
+      "name": "Revestimiento Madera Cedro Termotratado",
+      "category": "wood",
+      "colorHex": "#9A5B25",
+      "roughness": 0.58,
+      "metalness": 0.04,
+      "opacity": 1,
+      "hatchPattern": "diagonal",
+      "densityKgM3": 540,
+      "thermalConductivityWmK": 0.14,
+      "embodiedCarbonKgCo2PerKg": 0.09,
+      "fireResistanceMin": 30
+    },
+    {
+      "id": "mat-travertine",
+      "name": "Piedra Travertino Romano Natural",
+      "category": "masonry",
+      "colorHex": "#E7DFD3",
+      "roughness": 0.62,
+      "metalness": 0.04,
+      "opacity": 1,
+      "hatchPattern": "brick",
+      "densityKgM3": 2200,
+      "thermalConductivityWmK": 1.3,
+      "embodiedCarbonKgCo2PerKg": 0.11,
+      "fireResistanceMin": 150
+    },
+    {
+      "id": "mat-terracotta",
+      "name": "Ladrillo Terracota Artesanal Envejecido",
+      "category": "masonry",
+      "colorHex": "#B45309",
+      "roughness": 0.72,
+      "metalness": 0.04,
+      "opacity": 1,
+      "hatchPattern": "brick",
+      "densityKgM3": 1800,
+      "thermalConductivityWmK": 0.75,
+      "embodiedCarbonKgCo2PerKg": 0.22,
+      "fireResistanceMin": 150
+    },
+    {
+      "id": "mat-gold-bronze",
+      "name": "Aluminio Anodizado Bronce Champagne",
+      "category": "steel",
+      "colorHex": "#C59B5F",
+      "roughness": 0.32,
+      "metalness": 0.68,
+      "opacity": 1,
+      "hatchPattern": "diagonal",
+      "densityKgM3": 2700,
+      "thermalConductivityWmK": 45,
+      "embodiedCarbonKgCo2PerKg": 1.85,
+      "fireResistanceMin": 60
+    },
+    {
+      "id": "mat-steel-obsidian",
+      "name": "Acero Estructural Obsidiana Mate",
+      "category": "steel",
+      "colorHex": "#0F172A",
+      "roughness": 0.34,
+      "metalness": 0.75,
+      "opacity": 1,
+      "hatchPattern": "cross",
+      "densityKgM3": 7850,
+      "thermalConductivityWmK": 50,
+      "embodiedCarbonKgCo2PerKg": 1.85,
+      "fireResistanceMin": 60
+    },
+    {
+      "id": "mat-slab-white",
+      "name": "Losa Terraza Blanca Antideslizante",
+      "category": "finish",
+      "colorHex": "#F8FAFC",
+      "roughness": 0.7,
+      "metalness": 0.02,
+      "opacity": 1,
+      "hatchPattern": "solid",
+      "densityKgM3": 2350,
+      "thermalConductivityWmK": 1.4,
+      "embodiedCarbonKgCo2PerKg": 0.13,
+      "fireResistanceMin": 120
+    },
+    {
+      "id": "mat-slab-stone-dark",
+      "name": "Pavimento Piedra Basalto Flamed",
+      "category": "finish",
+      "colorHex": "#334155",
+      "roughness": 0.76,
+      "metalness": 0.04,
+      "opacity": 1,
+      "hatchPattern": "concrete",
+      "densityKgM3": 2400,
+      "thermalConductivityWmK": 1.5,
+      "embodiedCarbonKgCo2PerKg": 0.14,
+      "fireResistanceMin": 120
+    },
+    {
+      "id": "mat-slab-wood-deck",
+      "name": "Deck Exterior Madera Ipe / Cedro",
+      "category": "wood",
+      "colorHex": "#A1622B",
+      "roughness": 0.6,
+      "metalness": 0.02,
+      "opacity": 1,
+      "hatchPattern": "diagonal",
+      "densityKgM3": 680,
+      "thermalConductivityWmK": 0.16,
+      "embodiedCarbonKgCo2PerKg": 0.09,
+      "fireResistanceMin": 30
+    },
+    {
+      "id": "mat-slab-lawn",
+      "name": "Área Verde / Jardín Paisajístico Esmeralda",
+      "category": "finish",
+      "colorHex": "#15803D",
+      "roughness": 0.9,
+      "metalness": 0,
+      "opacity": 1,
+      "hatchPattern": "cross",
+      "densityKgM3": 1400,
+      "thermalConductivityWmK": 0.5,
+      "embodiedCarbonKgCo2PerKg": 0.02,
+      "fireResistanceMin": 30
+    },
+    {
+      "id": "mat-slab-lawn-light",
+      "name": "Césped Ornamental Parque",
+      "category": "finish",
+      "colorHex": "#16A34A",
+      "roughness": 0.88,
+      "metalness": 0,
+      "opacity": 1,
+      "hatchPattern": "cross",
+      "densityKgM3": 1400,
+      "thermalConductivityWmK": 0.5,
+      "embodiedCarbonKgCo2PerKg": 0.02,
+      "fireResistanceMin": 30
+    },
+    {
+      "id": "mat-slab-water",
+      "name": "Espejo de Agua / Laguna Turquesa",
+      "category": "glass",
+      "colorHex": "#06B6D4",
+      "roughness": 0.06,
+      "metalness": 0.12,
+      "opacity": 0.85,
+      "hatchPattern": "none",
+      "densityKgM3": 1000,
+      "thermalConductivityWmK": 0.6,
+      "embodiedCarbonKgCo2PerKg": 0.01,
+      "fireResistanceMin": 0
+    },
+    {
+      "id": "mat-slab-marble",
+      "name": "Piso Mármol Crema Marfil Pulido",
+      "category": "finish",
+      "colorHex": "#F1EDE4",
+      "roughness": 0.26,
+      "metalness": 0.06,
+      "opacity": 1,
+      "hatchPattern": "solid",
+      "densityKgM3": 2600,
+      "thermalConductivityWmK": 2,
+      "embodiedCarbonKgCo2PerKg": 0.16,
+      "fireResistanceMin": 180
+    },
+    {
+      "id": "mat-roof-graphite",
+      "name": "Cubierta Zinc-Alum Grafito Aislada R-5",
+      "category": "roofing",
+      "colorHex": "#1E293B",
+      "roughness": 0.38,
+      "metalness": 0.58,
+      "opacity": 1,
+      "hatchPattern": "diagonal",
+      "densityKgM3": 180,
+      "thermalConductivityWmK": 0.035,
+      "embodiedCarbonKgCo2PerKg": 1.45,
+      "fireResistanceMin": 60
+    },
+    {
+      "id": "mat-roof-bronze",
+      "name": "Cubierta Metálica Bronce Oscuro Aislada R-5",
+      "category": "roofing",
+      "colorHex": "#78350F",
+      "roughness": 0.4,
+      "metalness": 0.52,
+      "opacity": 1,
+      "hatchPattern": "diagonal",
+      "densityKgM3": 180,
+      "thermalConductivityWmK": 0.035,
+      "embodiedCarbonKgCo2PerKg": 1.45,
+      "fireResistanceMin": 60
+    },
+    {
+      "id": "mat-roof-white",
+      "name": "Cubierta Termoacústica Blanca Reflectante R-5",
+      "category": "roofing",
+      "colorHex": "#F1F5F9",
+      "roughness": 0.55,
+      "metalness": 0.12,
+      "opacity": 1,
+      "hatchPattern": "solid",
+      "densityKgM3": 160,
+      "thermalConductivityWmK": 0.035,
+      "embodiedCarbonKgCo2PerKg": 0.9,
+      "fireResistanceMin": 60
+    }
+  ],
+  "wallComposites": [
+    {
+      "id": "comp-ha-20",
+      "name": "Muro Hormigón Armado 20 cm",
+      "description": "Hormigón estructural H25 con aislación térmica EIFS y enlucido",
+      "totalThickness": 0.2,
+      "unitPriceM2Clp": 82000,
+      "isLoadBearing": true,
+      "isExternal": true,
+      "fireRating": "F-120",
+      "layers": [
+        {
+          "id": "l-ha-1",
+          "name": "Aislación EIFS 3 cm",
+          "materialId": "mat-eifs",
+          "thickness": 0.03,
+          "isCore": false
+        },
+        {
+          "id": "l-ha-2",
+          "name": "Núcleo Hormigón H25",
+          "materialId": "mat-concrete",
+          "thickness": 0.15,
+          "isCore": true
+        },
+        {
+          "id": "l-ha-3",
+          "name": "Estuco interior",
+          "materialId": "mat-stucco",
+          "thickness": 0.02,
+          "isCore": false
+        }
+      ]
+    },
+    {
+      "id": "comp-alb-eifs-24",
+      "name": "Albañilería + EIFS 24 cm",
+      "description": "Muro perimetral térmico con ladrillo y aislación EIFS 6 cm",
+      "totalThickness": 0.24,
+      "unitPriceM2Clp": 74500,
+      "isLoadBearing": true,
+      "isExternal": true,
+      "fireRating": "F-120",
+      "layers": [
+        {
+          "id": "l-alb-1",
+          "name": "EIFS exterior",
+          "materialId": "mat-eifs",
+          "thickness": 0.06,
+          "isCore": false
+        },
+        {
+          "id": "l-alb-2",
+          "name": "Albañilería armada",
+          "materialId": "mat-brick",
+          "thickness": 0.16,
+          "isCore": true
+        },
+        {
+          "id": "l-alb-3",
+          "name": "Enlucido interior",
+          "materialId": "mat-stucco",
+          "thickness": 0.02,
+          "isCore": false
+        }
+      ]
+    },
+    {
+      "id": "comp-tab-10",
+      "name": "Tabique Volcometal 10 cm",
+      "description": "Tabiquería interior acústica con estructura galvanizada y lana mineral",
+      "totalThickness": 0.1,
+      "unitPriceM2Clp": 36000,
+      "isLoadBearing": false,
+      "isExternal": false,
+      "fireRating": "F-60",
+      "layers": [
+        {
+          "id": "l-tab-1",
+          "name": "Placa yeso-cartón RF",
+          "materialId": "mat-drywall",
+          "thickness": 0.015,
+          "isCore": false
+        },
+        {
+          "id": "l-tab-2",
+          "name": "Alma acero/aislación",
+          "materialId": "mat-eifs",
+          "thickness": 0.07,
+          "isCore": true
+        },
+        {
+          "id": "l-tab-3",
+          "name": "Placa yeso-cartón RF",
+          "materialId": "mat-drywall",
+          "thickness": 0.015,
+          "isCore": false
+        }
+      ]
+    },
+    {
+      "id": "comp-curtain-12",
+      "name": "Muro Cortina Vidriado 12 cm",
+      "description": "Cerramiento liviano en aluminio y termopanel DVH Low-E",
+      "totalThickness": 0.12,
+      "unitPriceM2Clp": 195000,
+      "isLoadBearing": false,
+      "isExternal": true,
+      "fireRating": "F-30",
+      "layers": [
+        {
+          "id": "l-mc-1",
+          "name": "Cristal DVH",
+          "materialId": "mat-glass",
+          "thickness": 0.12,
+          "isCore": true
+        }
+      ]
+    },
+    {
+      "id": "comp-white-24",
+      "name": "Muro Estuco Blanco Puro + EIFS 24 cm",
+      "description": "Hormigón visto enlucido blanco puro con aislación EIFS 10 cm",
+      "totalThickness": 0.24,
+      "unitPriceM2Clp": 88000,
+      "isLoadBearing": true,
+      "isExternal": true,
+      "fireRating": "F-120",
+      "layers": [
+        {
+          "id": "comp-white-24-l1",
+          "name": "Aislación Térmica EIFS",
+          "materialId": "mat-eifs",
+          "thickness": 0.1,
+          "isCore": false
+        },
+        {
+          "id": "comp-white-24-l2",
+          "name": "Núcleo Arquitectónico",
+          "materialId": "mat-stucco-white",
+          "thickness": 0.14,
+          "isCore": true
+        }
+      ]
+    },
+    {
+      "id": "comp-basalt-26",
+      "name": "Muro Hormigón Basalto Oscuro 26 cm",
+      "description": "Hormigón arquitectónico oscuro sismorresistente con aislación",
+      "totalThickness": 0.26,
+      "unitPriceM2Clp": 96000,
+      "isLoadBearing": true,
+      "isExternal": true,
+      "fireRating": "F-180",
+      "layers": [
+        {
+          "id": "comp-basalt-26-l1",
+          "name": "Aislación Térmica EIFS",
+          "materialId": "mat-eifs",
+          "thickness": 0.1,
+          "isCore": false
+        },
+        {
+          "id": "comp-basalt-26-l2",
+          "name": "Núcleo Arquitectónico",
+          "materialId": "mat-basalt-dark",
+          "thickness": 0.16,
+          "isCore": true
+        }
+      ]
+    },
+    {
+      "id": "comp-cedar-24",
+      "name": "Muro Ventilado Cedro Termotratado 24 cm",
+      "description": "Fachada ventilada de cedro con núcleo aislado",
+      "totalThickness": 0.24,
+      "unitPriceM2Clp": 118000,
+      "isLoadBearing": true,
+      "isExternal": true,
+      "fireRating": "F-90",
+      "layers": [
+        {
+          "id": "comp-cedar-24-l1",
+          "name": "Aislación Térmica EIFS",
+          "materialId": "mat-eifs",
+          "thickness": 0.1,
+          "isCore": false
+        },
+        {
+          "id": "comp-cedar-24-l2",
+          "name": "Núcleo Arquitectónico",
+          "materialId": "mat-cedar-warm",
+          "thickness": 0.14,
+          "isCore": true
+        }
+      ]
+    },
+    {
+      "id": "comp-travertine-24",
+      "name": "Muro Travertino Romano Aislado 24 cm",
+      "description": "Revestimiento piedra natural travertino sobre núcleo armado",
+      "totalThickness": 0.24,
+      "unitPriceM2Clp": 125000,
+      "isLoadBearing": true,
+      "isExternal": true,
+      "fireRating": "F-150",
+      "layers": [
+        {
+          "id": "comp-travertine-24-l1",
+          "name": "Aislación Térmica EIFS",
+          "materialId": "mat-eifs",
+          "thickness": 0.1,
+          "isCore": false
+        },
+        {
+          "id": "comp-travertine-24-l2",
+          "name": "Núcleo Arquitectónico",
+          "materialId": "mat-travertine",
+          "thickness": 0.14,
+          "isCore": true
+        }
+      ]
+    },
+    {
+      "id": "comp-terracotta-24",
+      "name": "Muro Terracota Artesanal Aislado 24 cm",
+      "description": "Albañilería cara vista terracota con aislación térmica 10 cm",
+      "totalThickness": 0.24,
+      "unitPriceM2Clp": 94000,
+      "isLoadBearing": true,
+      "isExternal": true,
+      "fireRating": "F-120",
+      "layers": [
+        {
+          "id": "comp-terracotta-24-l1",
+          "name": "Aislación Térmica EIFS",
+          "materialId": "mat-eifs",
+          "thickness": 0.1,
+          "isCore": false
+        },
+        {
+          "id": "comp-terracotta-24-l2",
+          "name": "Núcleo Arquitectónico",
+          "materialId": "mat-terracotta",
+          "thickness": 0.14,
+          "isCore": true
+        }
+      ]
+    },
+    {
+      "id": "comp-gold-24",
+      "name": "Muro Metálico Bronce Champagne 24 cm",
+      "description": "Panel arquitectónico aluminio bronce con aislación interior",
+      "totalThickness": 0.24,
+      "unitPriceM2Clp": 142000,
+      "isLoadBearing": true,
+      "isExternal": true,
+      "fireRating": "F-90",
+      "layers": [
+        {
+          "id": "comp-gold-24-l1",
+          "name": "Aislación Térmica EIFS",
+          "materialId": "mat-eifs",
+          "thickness": 0.1,
+          "isCore": false
+        },
+        {
+          "id": "comp-gold-24-l2",
+          "name": "Núcleo Arquitectónico",
+          "materialId": "mat-gold-bronze",
+          "thickness": 0.14,
+          "isCore": true
+        }
+      ]
+    },
+    {
+      "id": "comp-ha-core-40",
+      "name": "Núcleo Sísmico H.A. Basalto 40 cm",
+      "description": "Muro de corte sismorresistente NCh 433 con aislación térmica",
+      "totalThickness": 0.4,
+      "unitPriceM2Clp": 138000,
+      "isLoadBearing": true,
+      "isExternal": true,
+      "fireRating": "F-180",
+      "layers": [
+        {
+          "id": "comp-ha-core-40-l1",
+          "name": "Aislación Térmica EIFS",
+          "materialId": "mat-eifs",
+          "thickness": 0.1,
+          "isCore": false
+        },
+        {
+          "id": "comp-ha-core-40-l2",
+          "name": "Núcleo Arquitectónico",
+          "materialId": "mat-basalt-dark",
+          "thickness": 0.3,
+          "isCore": true
+        }
+      ]
+    },
+    {
+      "id": "comp-ha-mega-60",
+      "name": "Muro de Corte Mega-Sísmico H.A. 60 cm",
+      "description": "Pilar-muro de rigidez lateral de alto desempeño NCh 433",
+      "totalThickness": 0.6,
+      "unitPriceM2Clp": 178000,
+      "isLoadBearing": true,
+      "isExternal": true,
+      "fireRating": "F-180",
+      "layers": [
+        {
+          "id": "comp-ha-mega-60-l1",
+          "name": "Aislación Térmica EIFS",
+          "materialId": "mat-eifs",
+          "thickness": 0.1,
+          "isCore": false
+        },
+        {
+          "id": "comp-ha-mega-60-l2",
+          "name": "Núcleo Arquitectónico",
+          "materialId": "mat-basalt-dark",
+          "thickness": 0.5,
+          "isCore": true
+        }
+      ]
+    },
+    {
+      "id": "comp-int-white-12",
+      "name": "Tabique Interior Blanco 12 cm",
+      "description": "Tabiquería interior acústica terminación blanco mate",
+      "totalThickness": 0.12,
+      "unitPriceM2Clp": 42000,
+      "isLoadBearing": false,
+      "isExternal": false,
+      "fireRating": "F-60",
+      "layers": [
+        {
+          "id": "comp-int-white-12-l1",
+          "name": "Aislación Térmica EIFS",
+          "materialId": "mat-eifs",
+          "thickness": 0.06,
+          "isCore": false
+        },
+        {
+          "id": "comp-int-white-12-l2",
+          "name": "Núcleo Arquitectónico",
+          "materialId": "mat-stucco-white",
+          "thickness": 0.06,
+          "isCore": true
+        }
+      ]
+    }
+  ],
+  "unitPrices": {
+    "slabConcreteM3Clp": 158000,
+    "columnConcreteM3Clp": 245000,
+    "beamConcreteM3Clp": 235000,
+    "roofM2Clp": 48500,
+    "stairConcreteM3Clp": 295000,
+    "curtainWallM2Clp": 215000,
+    "railingMlClp": 98000,
+    "doorUnitClp": 285000,
+    "windowM2Clp": 215000,
+    "finishFloorM2Clp": 42000
+  },
+  "stories": [
+    {
+      "id": "c1",
+      "name": "Piso 1 - Campus Central, Laguna y Accesos",
+      "index": 0,
+      "elevation": 0,
+      "height": 4.8,
+      "visible": true
+    },
+    {
+      "id": "c2",
+      "name": "Piso 2 - Oficinas, Auditorio y Laboratorios",
+      "index": 1,
+      "elevation": 4.8,
+      "height": 3.4,
+      "visible": true
+    },
+    {
+      "id": "c3",
+      "name": "Piso 3 - Puente Aéreo A (Norte ↔ Suroeste)",
+      "index": 2,
+      "elevation": 8.2,
+      "height": 3.4,
+      "visible": true
+    },
+    {
+      "id": "c4",
+      "name": "Piso 4 - Puente Aéreo B (Norte ↔ Sureste)",
+      "index": 3,
+      "elevation": 11.6,
+      "height": 3.4,
+      "visible": true
+    },
+    {
+      "id": "c5",
+      "name": "Piso 5 - Puente Aéreo C sobre Laguna (SO ↔ SE)",
+      "index": 4,
+      "elevation": 15,
+      "height": 3.4,
+      "visible": true
+    },
+    {
+      "id": "c6",
+      "name": "Piso 6 - Terrazas Escalonadas y Azotea Lab",
+      "index": 5,
+      "elevation": 18.4,
+      "height": 3.4,
+      "visible": true
+    },
+    {
+      "id": "c7",
+      "name": "Piso 7 - Torre Norte Ejecutiva y Jardín",
+      "index": 6,
+      "elevation": 21.8,
+      "height": 3.4,
+      "visible": true
+    },
+    {
+      "id": "c8",
+      "name": "Piso 8 - Torre Norte Mirador y Parque Solar",
+      "index": 7,
+      "elevation": 25.2,
+      "height": 3.4,
+      "visible": true
+    }
+  ],
+  "walls": [
+    {
+      "id": "wl-19",
+      "storyId": "c1",
+      "start": {
+        "x": 24,
+        "y": 34
+      },
+      "end": {
+        "x": 27.8,
+        "y": 34
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-20",
+      "storyId": "c1",
+      "start": {
+        "x": 50.2,
+        "y": 34
+      },
+      "end": {
+        "x": 54,
+        "y": 34
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-22",
+      "storyId": "c1",
+      "start": {
+        "x": 24,
+        "y": 50
+      },
+      "end": {
+        "x": 27.8,
+        "y": 50
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-23",
+      "storyId": "c1",
+      "start": {
+        "x": 50.2,
+        "y": 50
+      },
+      "end": {
+        "x": 54,
+        "y": 50
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-25",
+      "storyId": "c1",
+      "start": {
+        "x": 24,
+        "y": 34
+      },
+      "end": {
+        "x": 24,
+        "y": 37.2
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-26",
+      "storyId": "c1",
+      "start": {
+        "x": 24,
+        "y": 46.8
+      },
+      "end": {
+        "x": 24,
+        "y": 50
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-28",
+      "storyId": "c1",
+      "start": {
+        "x": 54,
+        "y": 34
+      },
+      "end": {
+        "x": 54,
+        "y": 37.2
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-29",
+      "storyId": "c1",
+      "start": {
+        "x": 54,
+        "y": 46.8
+      },
+      "end": {
+        "x": 54,
+        "y": 50
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-32",
+      "storyId": "c1",
+      "start": {
+        "x": 35.4,
+        "y": 39.8
+      },
+      "end": {
+        "x": 42.6,
+        "y": 39.8
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-31",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Norte I+D P1",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#0F172A",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-33",
+      "storyId": "c1",
+      "start": {
+        "x": 35.4,
+        "y": 44.2
+      },
+      "end": {
+        "x": 42.6,
+        "y": 44.2
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-34",
+      "storyId": "c1",
+      "start": {
+        "x": 35.4,
+        "y": 39.8
+      },
+      "end": {
+        "x": 35.4,
+        "y": 44.2
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-35",
+      "storyId": "c1",
+      "start": {
+        "x": 42.6,
+        "y": 39.8
+      },
+      "end": {
+        "x": 42.6,
+        "y": 44.2
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-36",
+      "storyId": "c1",
+      "start": {
+        "x": 39,
+        "y": 39.8
+      },
+      "end": {
+        "x": 39,
+        "y": 44.2
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-41",
+      "storyId": "c2",
+      "start": {
+        "x": 24,
+        "y": 34
+      },
+      "end": {
+        "x": 27.8,
+        "y": 34
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-42",
+      "storyId": "c2",
+      "start": {
+        "x": 50.2,
+        "y": 34
+      },
+      "end": {
+        "x": 54,
+        "y": 34
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-44",
+      "storyId": "c2",
+      "start": {
+        "x": 24,
+        "y": 50
+      },
+      "end": {
+        "x": 27.8,
+        "y": 50
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-45",
+      "storyId": "c2",
+      "start": {
+        "x": 50.2,
+        "y": 50
+      },
+      "end": {
+        "x": 54,
+        "y": 50
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-50",
+      "storyId": "c2",
+      "start": {
+        "x": 35.4,
+        "y": 39.8
+      },
+      "end": {
+        "x": 42.6,
+        "y": 39.8
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-49",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Norte I+D P2",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#0F172A",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-51",
+      "storyId": "c2",
+      "start": {
+        "x": 35.4,
+        "y": 44.2
+      },
+      "end": {
+        "x": 42.6,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-52",
+      "storyId": "c2",
+      "start": {
+        "x": 35.4,
+        "y": 39.8
+      },
+      "end": {
+        "x": 35.4,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-53",
+      "storyId": "c2",
+      "start": {
+        "x": 42.6,
+        "y": 39.8
+      },
+      "end": {
+        "x": 42.6,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-57",
+      "storyId": "c3",
+      "start": {
+        "x": 24,
+        "y": 34
+      },
+      "end": {
+        "x": 27.8,
+        "y": 34
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-58",
+      "storyId": "c3",
+      "start": {
+        "x": 50.2,
+        "y": 34
+      },
+      "end": {
+        "x": 54,
+        "y": 34
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-60",
+      "storyId": "c3",
+      "start": {
+        "x": 24,
+        "y": 50
+      },
+      "end": {
+        "x": 27.8,
+        "y": 50
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-61",
+      "storyId": "c3",
+      "start": {
+        "x": 50.2,
+        "y": 50
+      },
+      "end": {
+        "x": 54,
+        "y": 50
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-66",
+      "storyId": "c3",
+      "start": {
+        "x": 35.4,
+        "y": 39.8
+      },
+      "end": {
+        "x": 42.6,
+        "y": 39.8
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-65",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Norte I+D P3",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#0F172A",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-67",
+      "storyId": "c3",
+      "start": {
+        "x": 35.4,
+        "y": 44.2
+      },
+      "end": {
+        "x": 42.6,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-68",
+      "storyId": "c3",
+      "start": {
+        "x": 35.4,
+        "y": 39.8
+      },
+      "end": {
+        "x": 35.4,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-69",
+      "storyId": "c3",
+      "start": {
+        "x": 42.6,
+        "y": 39.8
+      },
+      "end": {
+        "x": 42.6,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-73",
+      "storyId": "c4",
+      "start": {
+        "x": 24,
+        "y": 34
+      },
+      "end": {
+        "x": 27.8,
+        "y": 34
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-74",
+      "storyId": "c4",
+      "start": {
+        "x": 50.2,
+        "y": 34
+      },
+      "end": {
+        "x": 54,
+        "y": 34
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-76",
+      "storyId": "c4",
+      "start": {
+        "x": 24,
+        "y": 50
+      },
+      "end": {
+        "x": 27.8,
+        "y": 50
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-77",
+      "storyId": "c4",
+      "start": {
+        "x": 50.2,
+        "y": 50
+      },
+      "end": {
+        "x": 54,
+        "y": 50
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-82",
+      "storyId": "c4",
+      "start": {
+        "x": 35.4,
+        "y": 39.8
+      },
+      "end": {
+        "x": 42.6,
+        "y": 39.8
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-81",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Norte I+D P4",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#0F172A",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-83",
+      "storyId": "c4",
+      "start": {
+        "x": 35.4,
+        "y": 44.2
+      },
+      "end": {
+        "x": 42.6,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-84",
+      "storyId": "c4",
+      "start": {
+        "x": 35.4,
+        "y": 39.8
+      },
+      "end": {
+        "x": 35.4,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-85",
+      "storyId": "c4",
+      "start": {
+        "x": 42.6,
+        "y": 39.8
+      },
+      "end": {
+        "x": 42.6,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-89",
+      "storyId": "c5",
+      "start": {
+        "x": 24,
+        "y": 34
+      },
+      "end": {
+        "x": 27.8,
+        "y": 34
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-90",
+      "storyId": "c5",
+      "start": {
+        "x": 50.2,
+        "y": 34
+      },
+      "end": {
+        "x": 54,
+        "y": 34
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-92",
+      "storyId": "c5",
+      "start": {
+        "x": 24,
+        "y": 50
+      },
+      "end": {
+        "x": 27.8,
+        "y": 50
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-93",
+      "storyId": "c5",
+      "start": {
+        "x": 50.2,
+        "y": 50
+      },
+      "end": {
+        "x": 54,
+        "y": 50
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-98",
+      "storyId": "c5",
+      "start": {
+        "x": 35.4,
+        "y": 39.8
+      },
+      "end": {
+        "x": 42.6,
+        "y": 39.8
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-97",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Norte I+D P5",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#0F172A",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-99",
+      "storyId": "c5",
+      "start": {
+        "x": 35.4,
+        "y": 44.2
+      },
+      "end": {
+        "x": 42.6,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-100",
+      "storyId": "c5",
+      "start": {
+        "x": 35.4,
+        "y": 39.8
+      },
+      "end": {
+        "x": 35.4,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-101",
+      "storyId": "c5",
+      "start": {
+        "x": 42.6,
+        "y": 39.8
+      },
+      "end": {
+        "x": 42.6,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-105",
+      "storyId": "c6",
+      "start": {
+        "x": 24,
+        "y": 34
+      },
+      "end": {
+        "x": 27.8,
+        "y": 34
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-106",
+      "storyId": "c6",
+      "start": {
+        "x": 50.2,
+        "y": 34
+      },
+      "end": {
+        "x": 54,
+        "y": 34
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-108",
+      "storyId": "c6",
+      "start": {
+        "x": 24,
+        "y": 50
+      },
+      "end": {
+        "x": 27.8,
+        "y": 50
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-109",
+      "storyId": "c6",
+      "start": {
+        "x": 50.2,
+        "y": 50
+      },
+      "end": {
+        "x": 54,
+        "y": 50
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-114",
+      "storyId": "c6",
+      "start": {
+        "x": 35.4,
+        "y": 39.8
+      },
+      "end": {
+        "x": 42.6,
+        "y": 39.8
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-113",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Norte I+D P6",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#0F172A",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-115",
+      "storyId": "c6",
+      "start": {
+        "x": 35.4,
+        "y": 44.2
+      },
+      "end": {
+        "x": 42.6,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-116",
+      "storyId": "c6",
+      "start": {
+        "x": 35.4,
+        "y": 39.8
+      },
+      "end": {
+        "x": 35.4,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-117",
+      "storyId": "c6",
+      "start": {
+        "x": 42.6,
+        "y": 39.8
+      },
+      "end": {
+        "x": 42.6,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-121",
+      "storyId": "c7",
+      "start": {
+        "x": 26.5,
+        "y": 34
+      },
+      "end": {
+        "x": 30.3,
+        "y": 34
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-122",
+      "storyId": "c7",
+      "start": {
+        "x": 47.7,
+        "y": 34
+      },
+      "end": {
+        "x": 51.5,
+        "y": 34
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-124",
+      "storyId": "c7",
+      "start": {
+        "x": 26.5,
+        "y": 50
+      },
+      "end": {
+        "x": 30.3,
+        "y": 50
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-125",
+      "storyId": "c7",
+      "start": {
+        "x": 47.7,
+        "y": 50
+      },
+      "end": {
+        "x": 51.5,
+        "y": 50
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-130",
+      "storyId": "c7",
+      "start": {
+        "x": 35.4,
+        "y": 39.8
+      },
+      "end": {
+        "x": 42.6,
+        "y": 39.8
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-129",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Norte I+D P7",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#0F172A",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-131",
+      "storyId": "c7",
+      "start": {
+        "x": 35.4,
+        "y": 44.2
+      },
+      "end": {
+        "x": 42.6,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-132",
+      "storyId": "c7",
+      "start": {
+        "x": 35.4,
+        "y": 39.8
+      },
+      "end": {
+        "x": 35.4,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-133",
+      "storyId": "c7",
+      "start": {
+        "x": 42.6,
+        "y": 39.8
+      },
+      "end": {
+        "x": 42.6,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-141",
+      "storyId": "c8",
+      "start": {
+        "x": 26.5,
+        "y": 34
+      },
+      "end": {
+        "x": 30.3,
+        "y": 34
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-142",
+      "storyId": "c8",
+      "start": {
+        "x": 47.7,
+        "y": 34
+      },
+      "end": {
+        "x": 51.5,
+        "y": 34
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-144",
+      "storyId": "c8",
+      "start": {
+        "x": 26.5,
+        "y": 50
+      },
+      "end": {
+        "x": 30.3,
+        "y": 50
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-145",
+      "storyId": "c8",
+      "start": {
+        "x": 47.7,
+        "y": 50
+      },
+      "end": {
+        "x": 51.5,
+        "y": 50
+      },
+      "compositeId": "comp-white-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-150",
+      "storyId": "c8",
+      "start": {
+        "x": 35.4,
+        "y": 39.8
+      },
+      "end": {
+        "x": 42.6,
+        "y": 39.8
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-149",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Norte I+D P8",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#0F172A",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-151",
+      "storyId": "c8",
+      "start": {
+        "x": 35.4,
+        "y": 44.2
+      },
+      "end": {
+        "x": 42.6,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-152",
+      "storyId": "c8",
+      "start": {
+        "x": 35.4,
+        "y": 39.8
+      },
+      "end": {
+        "x": 35.4,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-153",
+      "storyId": "c8",
+      "start": {
+        "x": 42.6,
+        "y": 39.8
+      },
+      "end": {
+        "x": 42.6,
+        "y": 44.2
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-166",
+      "storyId": "c1",
+      "start": {
+        "x": 7,
+        "y": 11
+      },
+      "end": {
+        "x": 10.2,
+        "y": 11
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-167",
+      "storyId": "c1",
+      "start": {
+        "x": 23.8,
+        "y": 11
+      },
+      "end": {
+        "x": 27,
+        "y": 11
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-169",
+      "storyId": "c1",
+      "start": {
+        "x": 7,
+        "y": 26
+      },
+      "end": {
+        "x": 10.2,
+        "y": 26
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-170",
+      "storyId": "c1",
+      "start": {
+        "x": 23.8,
+        "y": 26
+      },
+      "end": {
+        "x": 27,
+        "y": 26
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-172",
+      "storyId": "c1",
+      "start": {
+        "x": 7,
+        "y": 11
+      },
+      "end": {
+        "x": 7,
+        "y": 14.2
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-173",
+      "storyId": "c1",
+      "start": {
+        "x": 7,
+        "y": 22.8
+      },
+      "end": {
+        "x": 7,
+        "y": 26
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-175",
+      "storyId": "c1",
+      "start": {
+        "x": 27,
+        "y": 11
+      },
+      "end": {
+        "x": 27,
+        "y": 14.2
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-176",
+      "storyId": "c1",
+      "start": {
+        "x": 27,
+        "y": 22.8
+      },
+      "end": {
+        "x": 27,
+        "y": 26
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-179",
+      "storyId": "c1",
+      "start": {
+        "x": 13.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 20.6,
+        "y": 16.3
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-178",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Suroeste Innovación P1",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#C59B5F",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-180",
+      "storyId": "c1",
+      "start": {
+        "x": 13.4,
+        "y": 20.7
+      },
+      "end": {
+        "x": 20.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-181",
+      "storyId": "c1",
+      "start": {
+        "x": 13.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 13.4,
+        "y": 20.7
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-182",
+      "storyId": "c1",
+      "start": {
+        "x": 20.6,
+        "y": 16.3
+      },
+      "end": {
+        "x": 20.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-183",
+      "storyId": "c1",
+      "start": {
+        "x": 17,
+        "y": 16.3
+      },
+      "end": {
+        "x": 17,
+        "y": 20.7
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-188",
+      "storyId": "c2",
+      "start": {
+        "x": 7,
+        "y": 11
+      },
+      "end": {
+        "x": 10.2,
+        "y": 11
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-189",
+      "storyId": "c2",
+      "start": {
+        "x": 23.8,
+        "y": 11
+      },
+      "end": {
+        "x": 27,
+        "y": 11
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-191",
+      "storyId": "c2",
+      "start": {
+        "x": 7,
+        "y": 26
+      },
+      "end": {
+        "x": 10.2,
+        "y": 26
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-192",
+      "storyId": "c2",
+      "start": {
+        "x": 23.8,
+        "y": 26
+      },
+      "end": {
+        "x": 27,
+        "y": 26
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-197",
+      "storyId": "c2",
+      "start": {
+        "x": 13.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 20.6,
+        "y": 16.3
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-196",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Suroeste Innovación P2",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#C59B5F",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-198",
+      "storyId": "c2",
+      "start": {
+        "x": 13.4,
+        "y": 20.7
+      },
+      "end": {
+        "x": 20.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-199",
+      "storyId": "c2",
+      "start": {
+        "x": 13.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 13.4,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-200",
+      "storyId": "c2",
+      "start": {
+        "x": 20.6,
+        "y": 16.3
+      },
+      "end": {
+        "x": 20.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-204",
+      "storyId": "c3",
+      "start": {
+        "x": 7,
+        "y": 11
+      },
+      "end": {
+        "x": 10.2,
+        "y": 11
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-205",
+      "storyId": "c3",
+      "start": {
+        "x": 23.8,
+        "y": 11
+      },
+      "end": {
+        "x": 27,
+        "y": 11
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-207",
+      "storyId": "c3",
+      "start": {
+        "x": 7,
+        "y": 26
+      },
+      "end": {
+        "x": 10.2,
+        "y": 26
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-208",
+      "storyId": "c3",
+      "start": {
+        "x": 23.8,
+        "y": 26
+      },
+      "end": {
+        "x": 27,
+        "y": 26
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-213",
+      "storyId": "c3",
+      "start": {
+        "x": 13.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 20.6,
+        "y": 16.3
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-212",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Suroeste Innovación P3",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#C59B5F",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-214",
+      "storyId": "c3",
+      "start": {
+        "x": 13.4,
+        "y": 20.7
+      },
+      "end": {
+        "x": 20.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-215",
+      "storyId": "c3",
+      "start": {
+        "x": 13.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 13.4,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-216",
+      "storyId": "c3",
+      "start": {
+        "x": 20.6,
+        "y": 16.3
+      },
+      "end": {
+        "x": 20.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-220",
+      "storyId": "c4",
+      "start": {
+        "x": 7,
+        "y": 11
+      },
+      "end": {
+        "x": 10.2,
+        "y": 11
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-221",
+      "storyId": "c4",
+      "start": {
+        "x": 23.8,
+        "y": 11
+      },
+      "end": {
+        "x": 27,
+        "y": 11
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-223",
+      "storyId": "c4",
+      "start": {
+        "x": 7,
+        "y": 26
+      },
+      "end": {
+        "x": 10.2,
+        "y": 26
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-224",
+      "storyId": "c4",
+      "start": {
+        "x": 23.8,
+        "y": 26
+      },
+      "end": {
+        "x": 27,
+        "y": 26
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-229",
+      "storyId": "c4",
+      "start": {
+        "x": 13.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 20.6,
+        "y": 16.3
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-228",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Suroeste Innovación P4",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#C59B5F",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-230",
+      "storyId": "c4",
+      "start": {
+        "x": 13.4,
+        "y": 20.7
+      },
+      "end": {
+        "x": 20.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-231",
+      "storyId": "c4",
+      "start": {
+        "x": 13.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 13.4,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-232",
+      "storyId": "c4",
+      "start": {
+        "x": 20.6,
+        "y": 16.3
+      },
+      "end": {
+        "x": 20.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-236",
+      "storyId": "c5",
+      "start": {
+        "x": 7,
+        "y": 11
+      },
+      "end": {
+        "x": 10.2,
+        "y": 11
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-237",
+      "storyId": "c5",
+      "start": {
+        "x": 23.8,
+        "y": 11
+      },
+      "end": {
+        "x": 27,
+        "y": 11
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-239",
+      "storyId": "c5",
+      "start": {
+        "x": 7,
+        "y": 26
+      },
+      "end": {
+        "x": 10.2,
+        "y": 26
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-240",
+      "storyId": "c5",
+      "start": {
+        "x": 23.8,
+        "y": 26
+      },
+      "end": {
+        "x": 27,
+        "y": 26
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-245",
+      "storyId": "c5",
+      "start": {
+        "x": 13.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 20.6,
+        "y": 16.3
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-244",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Suroeste Innovación P5",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#C59B5F",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-246",
+      "storyId": "c5",
+      "start": {
+        "x": 13.4,
+        "y": 20.7
+      },
+      "end": {
+        "x": 20.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-247",
+      "storyId": "c5",
+      "start": {
+        "x": 13.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 13.4,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-248",
+      "storyId": "c5",
+      "start": {
+        "x": 20.6,
+        "y": 16.3
+      },
+      "end": {
+        "x": 20.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-252",
+      "storyId": "c6",
+      "start": {
+        "x": 7,
+        "y": 11
+      },
+      "end": {
+        "x": 10.2,
+        "y": 11
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-253",
+      "storyId": "c6",
+      "start": {
+        "x": 23.8,
+        "y": 11
+      },
+      "end": {
+        "x": 27,
+        "y": 11
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-255",
+      "storyId": "c6",
+      "start": {
+        "x": 7,
+        "y": 26
+      },
+      "end": {
+        "x": 10.2,
+        "y": 26
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-256",
+      "storyId": "c6",
+      "start": {
+        "x": 23.8,
+        "y": 26
+      },
+      "end": {
+        "x": 27,
+        "y": 26
+      },
+      "compositeId": "comp-cedar-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-261",
+      "storyId": "c6",
+      "start": {
+        "x": 13.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 20.6,
+        "y": 16.3
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-260",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Suroeste Innovación P6",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#C59B5F",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-262",
+      "storyId": "c6",
+      "start": {
+        "x": 13.4,
+        "y": 20.7
+      },
+      "end": {
+        "x": 20.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-263",
+      "storyId": "c6",
+      "start": {
+        "x": 13.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 13.4,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-264",
+      "storyId": "c6",
+      "start": {
+        "x": 20.6,
+        "y": 16.3
+      },
+      "end": {
+        "x": 20.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-269",
+      "storyId": "c1",
+      "start": {
+        "x": 51,
+        "y": 11
+      },
+      "end": {
+        "x": 54.2,
+        "y": 11
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-270",
+      "storyId": "c1",
+      "start": {
+        "x": 67.8,
+        "y": 11
+      },
+      "end": {
+        "x": 71,
+        "y": 11
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-272",
+      "storyId": "c1",
+      "start": {
+        "x": 51,
+        "y": 26
+      },
+      "end": {
+        "x": 54.2,
+        "y": 26
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-273",
+      "storyId": "c1",
+      "start": {
+        "x": 67.8,
+        "y": 26
+      },
+      "end": {
+        "x": 71,
+        "y": 26
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-275",
+      "storyId": "c1",
+      "start": {
+        "x": 51,
+        "y": 11
+      },
+      "end": {
+        "x": 51,
+        "y": 14.2
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-276",
+      "storyId": "c1",
+      "start": {
+        "x": 51,
+        "y": 22.8
+      },
+      "end": {
+        "x": 51,
+        "y": 26
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-278",
+      "storyId": "c1",
+      "start": {
+        "x": 71,
+        "y": 11
+      },
+      "end": {
+        "x": 71,
+        "y": 14.2
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-279",
+      "storyId": "c1",
+      "start": {
+        "x": 71,
+        "y": 22.8
+      },
+      "end": {
+        "x": 71,
+        "y": 26
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-282",
+      "storyId": "c1",
+      "start": {
+        "x": 57.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 64.6,
+        "y": 16.3
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-281",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Sureste Labs P1",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#C59B5F",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-283",
+      "storyId": "c1",
+      "start": {
+        "x": 57.4,
+        "y": 20.7
+      },
+      "end": {
+        "x": 64.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-284",
+      "storyId": "c1",
+      "start": {
+        "x": 57.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 57.4,
+        "y": 20.7
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-285",
+      "storyId": "c1",
+      "start": {
+        "x": 64.6,
+        "y": 16.3
+      },
+      "end": {
+        "x": 64.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-286",
+      "storyId": "c1",
+      "start": {
+        "x": 61,
+        "y": 16.3
+      },
+      "end": {
+        "x": 61,
+        "y": 20.7
+      },
+      "compositeId": "comp-ha-mega-60",
+      "thickness": 0.6,
+      "height": 4.8,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-291",
+      "storyId": "c2",
+      "start": {
+        "x": 51,
+        "y": 11
+      },
+      "end": {
+        "x": 54.2,
+        "y": 11
+      },
+      "compositeId": "comp-gold-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-292",
+      "storyId": "c2",
+      "start": {
+        "x": 67.8,
+        "y": 11
+      },
+      "end": {
+        "x": 71,
+        "y": 11
+      },
+      "compositeId": "comp-gold-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-294",
+      "storyId": "c2",
+      "start": {
+        "x": 51,
+        "y": 26
+      },
+      "end": {
+        "x": 54.2,
+        "y": 26
+      },
+      "compositeId": "comp-gold-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-295",
+      "storyId": "c2",
+      "start": {
+        "x": 67.8,
+        "y": 26
+      },
+      "end": {
+        "x": 71,
+        "y": 26
+      },
+      "compositeId": "comp-gold-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-300",
+      "storyId": "c2",
+      "start": {
+        "x": 57.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 64.6,
+        "y": 16.3
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-299",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Sureste Labs P2",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#C59B5F",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-301",
+      "storyId": "c2",
+      "start": {
+        "x": 57.4,
+        "y": 20.7
+      },
+      "end": {
+        "x": 64.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-302",
+      "storyId": "c2",
+      "start": {
+        "x": 57.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 57.4,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-303",
+      "storyId": "c2",
+      "start": {
+        "x": 64.6,
+        "y": 16.3
+      },
+      "end": {
+        "x": 64.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-307",
+      "storyId": "c3",
+      "start": {
+        "x": 51,
+        "y": 11
+      },
+      "end": {
+        "x": 54.2,
+        "y": 11
+      },
+      "compositeId": "comp-gold-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-308",
+      "storyId": "c3",
+      "start": {
+        "x": 67.8,
+        "y": 11
+      },
+      "end": {
+        "x": 71,
+        "y": 11
+      },
+      "compositeId": "comp-gold-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-310",
+      "storyId": "c3",
+      "start": {
+        "x": 51,
+        "y": 26
+      },
+      "end": {
+        "x": 54.2,
+        "y": 26
+      },
+      "compositeId": "comp-gold-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-311",
+      "storyId": "c3",
+      "start": {
+        "x": 67.8,
+        "y": 26
+      },
+      "end": {
+        "x": 71,
+        "y": 26
+      },
+      "compositeId": "comp-gold-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-316",
+      "storyId": "c3",
+      "start": {
+        "x": 57.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 64.6,
+        "y": 16.3
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-315",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Sureste Labs P3",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#C59B5F",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-317",
+      "storyId": "c3",
+      "start": {
+        "x": 57.4,
+        "y": 20.7
+      },
+      "end": {
+        "x": 64.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-318",
+      "storyId": "c3",
+      "start": {
+        "x": 57.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 57.4,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-319",
+      "storyId": "c3",
+      "start": {
+        "x": 64.6,
+        "y": 16.3
+      },
+      "end": {
+        "x": 64.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-323",
+      "storyId": "c4",
+      "start": {
+        "x": 51,
+        "y": 11
+      },
+      "end": {
+        "x": 54.2,
+        "y": 11
+      },
+      "compositeId": "comp-gold-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-324",
+      "storyId": "c4",
+      "start": {
+        "x": 67.8,
+        "y": 11
+      },
+      "end": {
+        "x": 71,
+        "y": 11
+      },
+      "compositeId": "comp-gold-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-326",
+      "storyId": "c4",
+      "start": {
+        "x": 51,
+        "y": 26
+      },
+      "end": {
+        "x": 54.2,
+        "y": 26
+      },
+      "compositeId": "comp-gold-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-327",
+      "storyId": "c4",
+      "start": {
+        "x": 67.8,
+        "y": 26
+      },
+      "end": {
+        "x": 71,
+        "y": 26
+      },
+      "compositeId": "comp-gold-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-332",
+      "storyId": "c4",
+      "start": {
+        "x": 57.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 64.6,
+        "y": 16.3
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-331",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Sureste Labs P4",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#C59B5F",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-333",
+      "storyId": "c4",
+      "start": {
+        "x": 57.4,
+        "y": 20.7
+      },
+      "end": {
+        "x": 64.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-334",
+      "storyId": "c4",
+      "start": {
+        "x": 57.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 57.4,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-335",
+      "storyId": "c4",
+      "start": {
+        "x": 64.6,
+        "y": 16.3
+      },
+      "end": {
+        "x": 64.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-339",
+      "storyId": "c5",
+      "start": {
+        "x": 51,
+        "y": 11
+      },
+      "end": {
+        "x": 54.2,
+        "y": 11
+      },
+      "compositeId": "comp-gold-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-340",
+      "storyId": "c5",
+      "start": {
+        "x": 67.8,
+        "y": 11
+      },
+      "end": {
+        "x": 71,
+        "y": 11
+      },
+      "compositeId": "comp-gold-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-342",
+      "storyId": "c5",
+      "start": {
+        "x": 51,
+        "y": 26
+      },
+      "end": {
+        "x": 54.2,
+        "y": 26
+      },
+      "compositeId": "comp-gold-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-343",
+      "storyId": "c5",
+      "start": {
+        "x": 67.8,
+        "y": 26
+      },
+      "end": {
+        "x": 71,
+        "y": 26
+      },
+      "compositeId": "comp-gold-24",
+      "thickness": 0.24,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": true
+    },
+    {
+      "id": "wl-348",
+      "storyId": "c5",
+      "start": {
+        "x": 57.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 64.6,
+        "y": 16.3
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [
+        {
+          "id": "dr-347",
+          "kind": "door",
+          "code": "P-01",
+          "name": "Acceso Torre Sureste Labs P5",
+          "offset": 2.9,
+          "width": 1.2,
+          "height": 2.2,
+          "sillHeight": 0,
+          "swing": "left-in",
+          "frameColor": "#C59B5F",
+          "doorRole": "access"
+        }
+      ],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-349",
+      "storyId": "c5",
+      "start": {
+        "x": 57.4,
+        "y": 20.7
+      },
+      "end": {
+        "x": 64.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-350",
+      "storyId": "c5",
+      "start": {
+        "x": 57.4,
+        "y": 16.3
+      },
+      "end": {
+        "x": 57.4,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    },
+    {
+      "id": "wl-351",
+      "storyId": "c5",
+      "start": {
+        "x": 64.6,
+        "y": 16.3
+      },
+      "end": {
+        "x": 64.6,
+        "y": 20.7
+      },
+      "compositeId": "comp-basalt-26",
+      "thickness": 0.26,
+      "height": 3.4,
+      "baseOffset": 0,
+      "openings": [],
+      "isLoadBearing": true,
+      "isExternal": false
+    }
+  ],
+  "slabs": [
+    {
+      "id": "sl-1",
+      "storyId": "c1",
+      "name": "Bulevar Campus Piedra Oscura",
+      "points": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 78,
+          "y": 0
+        },
+        {
+          "x": 78,
+          "y": 56
+        },
+        {
+          "x": 0,
+          "y": 56
+        }
+      ],
+      "thickness": 0.35,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-stone-dark"
+    },
+    {
+      "id": "sl-2",
+      "storyId": "c1",
+      "name": "Parque Central Esmeralda Oeste",
+      "points": [
+        {
+          "x": 2,
+          "y": 2
+        },
+        {
+          "x": 26,
+          "y": 2
+        },
+        {
+          "x": 26,
+          "y": 28
+        },
+        {
+          "x": 2,
+          "y": 28
+        }
+      ],
+      "thickness": 0.14,
+      "elevationOffset": 0.03,
+      "materialId": "mat-slab-lawn"
+    },
+    {
+      "id": "sl-3",
+      "storyId": "c1",
+      "name": "Parque Central Esmeralda Este",
+      "points": [
+        {
+          "x": 52,
+          "y": 2
+        },
+        {
+          "x": 76,
+          "y": 2
+        },
+        {
+          "x": 76,
+          "y": 28
+        },
+        {
+          "x": 52,
+          "y": 28
+        }
+      ],
+      "thickness": 0.14,
+      "elevationOffset": 0.03,
+      "materialId": "mat-slab-lawn-light"
+    },
+    {
+      "id": "sl-4",
+      "storyId": "c1",
+      "name": "Parque Norte Campus",
+      "points": [
+        {
+          "x": 2,
+          "y": 34
+        },
+        {
+          "x": 20,
+          "y": 34
+        },
+        {
+          "x": 20,
+          "y": 54
+        },
+        {
+          "x": 2,
+          "y": 54
+        }
+      ],
+      "thickness": 0.14,
+      "elevationOffset": 0.03,
+      "materialId": "mat-slab-lawn-light"
+    },
+    {
+      "id": "sl-5",
+      "storyId": "c1",
+      "name": "Parque Noreste Campus",
+      "points": [
+        {
+          "x": 58,
+          "y": 34
+        },
+        {
+          "x": 76,
+          "y": 34
+        },
+        {
+          "x": 76,
+          "y": 54
+        },
+        {
+          "x": 58,
+          "y": 54
+        }
+      ],
+      "thickness": 0.14,
+      "elevationOffset": 0.03,
+      "materialId": "mat-slab-lawn"
+    },
+    {
+      "id": "sl-6",
+      "storyId": "c1",
+      "name": "Laguna Espejo Central Campus",
+      "points": [
+        {
+          "x": 30,
+          "y": 12
+        },
+        {
+          "x": 48,
+          "y": 12
+        },
+        {
+          "x": 48,
+          "y": 23
+        },
+        {
+          "x": 30,
+          "y": 23
+        }
+      ],
+      "thickness": 0.1,
+      "elevationOffset": 0.04,
+      "materialId": "mat-slab-water"
+    },
+    {
+      "id": "sl-7",
+      "storyId": "c1",
+      "name": "Deck Pasarela Laguna Campus",
+      "points": [
+        {
+          "x": 28,
+          "y": 23.2
+        },
+        {
+          "x": 50,
+          "y": 23.2
+        },
+        {
+          "x": 50,
+          "y": 28.2
+        },
+        {
+          "x": 28,
+          "y": 28.2
+        }
+      ],
+      "thickness": 0.14,
+      "elevationOffset": 0.05,
+      "materialId": "mat-slab-wood-deck"
+    },
+    {
+      "id": "sl-18",
+      "storyId": "c1",
+      "name": "Losa Torre Norte I+D P1",
+      "points": [
+        {
+          "x": 24,
+          "y": 34
+        },
+        {
+          "x": 54,
+          "y": 34
+        },
+        {
+          "x": 54,
+          "y": 50
+        },
+        {
+          "x": 24,
+          "y": 50
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-marble"
+    },
+    {
+      "id": "sl-40",
+      "storyId": "c2",
+      "name": "Losa Torre Norte I+D P2",
+      "points": [
+        {
+          "x": 24,
+          "y": 34
+        },
+        {
+          "x": 54,
+          "y": 34
+        },
+        {
+          "x": 54,
+          "y": 50
+        },
+        {
+          "x": 24,
+          "y": 50
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-white"
+    },
+    {
+      "id": "sl-56",
+      "storyId": "c3",
+      "name": "Losa Torre Norte I+D P3",
+      "points": [
+        {
+          "x": 24,
+          "y": 34
+        },
+        {
+          "x": 54,
+          "y": 34
+        },
+        {
+          "x": 54,
+          "y": 50
+        },
+        {
+          "x": 24,
+          "y": 50
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-white"
+    },
+    {
+      "id": "sl-72",
+      "storyId": "c4",
+      "name": "Losa Torre Norte I+D P4",
+      "points": [
+        {
+          "x": 24,
+          "y": 34
+        },
+        {
+          "x": 54,
+          "y": 34
+        },
+        {
+          "x": 54,
+          "y": 50
+        },
+        {
+          "x": 24,
+          "y": 50
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-white"
+    },
+    {
+      "id": "sl-88",
+      "storyId": "c5",
+      "name": "Losa Torre Norte I+D P5",
+      "points": [
+        {
+          "x": 24,
+          "y": 34
+        },
+        {
+          "x": 54,
+          "y": 34
+        },
+        {
+          "x": 54,
+          "y": 50
+        },
+        {
+          "x": 24,
+          "y": 50
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-white"
+    },
+    {
+      "id": "sl-104",
+      "storyId": "c6",
+      "name": "Losa Torre Norte I+D P6",
+      "points": [
+        {
+          "x": 24,
+          "y": 34
+        },
+        {
+          "x": 54,
+          "y": 34
+        },
+        {
+          "x": 54,
+          "y": 50
+        },
+        {
+          "x": 24,
+          "y": 50
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-white"
+    },
+    {
+      "id": "sl-120",
+      "storyId": "c7",
+      "name": "Losa Torre Norte I+D P7",
+      "points": [
+        {
+          "x": 26.5,
+          "y": 34
+        },
+        {
+          "x": 51.5,
+          "y": 34
+        },
+        {
+          "x": 51.5,
+          "y": 50
+        },
+        {
+          "x": 26.5,
+          "y": 50
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-white"
+    },
+    {
+      "id": "sl-136",
+      "storyId": "c7",
+      "name": "Terraza Verde Torre Norte Oeste",
+      "points": [
+        {
+          "x": 24.1,
+          "y": 34.1
+        },
+        {
+          "x": 26.4,
+          "y": 34.1
+        },
+        {
+          "x": 26.4,
+          "y": 49.9
+        },
+        {
+          "x": 24.1,
+          "y": 49.9
+        }
+      ],
+      "thickness": 0.14,
+      "elevationOffset": 0.03,
+      "materialId": "mat-slab-lawn"
+    },
+    {
+      "id": "sl-137",
+      "storyId": "c7",
+      "name": "Terraza Verde Torre Norte Este",
+      "points": [
+        {
+          "x": 51.6,
+          "y": 34.1
+        },
+        {
+          "x": 53.9,
+          "y": 34.1
+        },
+        {
+          "x": 53.9,
+          "y": 49.9
+        },
+        {
+          "x": 51.6,
+          "y": 49.9
+        }
+      ],
+      "thickness": 0.14,
+      "elevationOffset": 0.03,
+      "materialId": "mat-slab-lawn"
+    },
+    {
+      "id": "sl-140",
+      "storyId": "c8",
+      "name": "Losa Torre Norte I+D P8",
+      "points": [
+        {
+          "x": 26.5,
+          "y": 34
+        },
+        {
+          "x": 51.5,
+          "y": 34
+        },
+        {
+          "x": 51.5,
+          "y": 50
+        },
+        {
+          "x": 26.5,
+          "y": 50
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-white"
+    },
+    {
+      "id": "sl-165",
+      "storyId": "c1",
+      "name": "Losa Torre Suroeste Innovación P1",
+      "points": [
+        {
+          "x": 7,
+          "y": 11
+        },
+        {
+          "x": 27,
+          "y": 11
+        },
+        {
+          "x": 27,
+          "y": 26
+        },
+        {
+          "x": 7,
+          "y": 26
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-stone-dark"
+    },
+    {
+      "id": "sl-187",
+      "storyId": "c2",
+      "name": "Losa Torre Suroeste Innovación P2",
+      "points": [
+        {
+          "x": 7,
+          "y": 11
+        },
+        {
+          "x": 27,
+          "y": 11
+        },
+        {
+          "x": 27,
+          "y": 26
+        },
+        {
+          "x": 7,
+          "y": 26
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-stone-dark"
+    },
+    {
+      "id": "sl-203",
+      "storyId": "c3",
+      "name": "Losa Torre Suroeste Innovación P3",
+      "points": [
+        {
+          "x": 7,
+          "y": 11
+        },
+        {
+          "x": 27,
+          "y": 11
+        },
+        {
+          "x": 27,
+          "y": 26
+        },
+        {
+          "x": 7,
+          "y": 26
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-stone-dark"
+    },
+    {
+      "id": "sl-219",
+      "storyId": "c4",
+      "name": "Losa Torre Suroeste Innovación P4",
+      "points": [
+        {
+          "x": 7,
+          "y": 11
+        },
+        {
+          "x": 27,
+          "y": 11
+        },
+        {
+          "x": 27,
+          "y": 26
+        },
+        {
+          "x": 7,
+          "y": 26
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-stone-dark"
+    },
+    {
+      "id": "sl-235",
+      "storyId": "c5",
+      "name": "Losa Torre Suroeste Innovación P5",
+      "points": [
+        {
+          "x": 7,
+          "y": 11
+        },
+        {
+          "x": 27,
+          "y": 11
+        },
+        {
+          "x": 27,
+          "y": 26
+        },
+        {
+          "x": 7,
+          "y": 26
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-stone-dark"
+    },
+    {
+      "id": "sl-251",
+      "storyId": "c6",
+      "name": "Losa Torre Suroeste Innovación P6",
+      "points": [
+        {
+          "x": 7,
+          "y": 11
+        },
+        {
+          "x": 27,
+          "y": 11
+        },
+        {
+          "x": 27,
+          "y": 26
+        },
+        {
+          "x": 7,
+          "y": 26
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-wood-deck"
+    },
+    {
+      "id": "sl-268",
+      "storyId": "c1",
+      "name": "Losa Torre Sureste Labs P1",
+      "points": [
+        {
+          "x": 51,
+          "y": 11
+        },
+        {
+          "x": 71,
+          "y": 11
+        },
+        {
+          "x": 71,
+          "y": 26
+        },
+        {
+          "x": 51,
+          "y": 26
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-marble"
+    },
+    {
+      "id": "sl-290",
+      "storyId": "c2",
+      "name": "Losa Torre Sureste Labs P2",
+      "points": [
+        {
+          "x": 51,
+          "y": 11
+        },
+        {
+          "x": 71,
+          "y": 11
+        },
+        {
+          "x": 71,
+          "y": 26
+        },
+        {
+          "x": 51,
+          "y": 26
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-white"
+    },
+    {
+      "id": "sl-306",
+      "storyId": "c3",
+      "name": "Losa Torre Sureste Labs P3",
+      "points": [
+        {
+          "x": 51,
+          "y": 11
+        },
+        {
+          "x": 71,
+          "y": 11
+        },
+        {
+          "x": 71,
+          "y": 26
+        },
+        {
+          "x": 51,
+          "y": 26
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-white"
+    },
+    {
+      "id": "sl-322",
+      "storyId": "c4",
+      "name": "Losa Torre Sureste Labs P4",
+      "points": [
+        {
+          "x": 51,
+          "y": 11
+        },
+        {
+          "x": 71,
+          "y": 11
+        },
+        {
+          "x": 71,
+          "y": 26
+        },
+        {
+          "x": 51,
+          "y": 26
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-white"
+    },
+    {
+      "id": "sl-338",
+      "storyId": "c5",
+      "name": "Losa Torre Sureste Labs P5",
+      "points": [
+        {
+          "x": 51,
+          "y": 11
+        },
+        {
+          "x": 71,
+          "y": 11
+        },
+        {
+          "x": 71,
+          "y": 26
+        },
+        {
+          "x": 51,
+          "y": 26
+        }
+      ],
+      "thickness": 0.26,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-white"
+    },
+    {
+      "id": "sl-361",
+      "storyId": "c3",
+      "name": "Puente Aéreo A (SO ↔ Norte)",
+      "points": [
+        {
+          "x": 22,
+          "y": 26
+        },
+        {
+          "x": 27,
+          "y": 26
+        },
+        {
+          "x": 27,
+          "y": 34
+        },
+        {
+          "x": 22,
+          "y": 34
+        }
+      ],
+      "thickness": 0.28,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-wood-deck"
+    },
+    {
+      "id": "sl-367",
+      "storyId": "c4",
+      "name": "Puente Aéreo B (SE ↔ Norte)",
+      "points": [
+        {
+          "x": 51,
+          "y": 26
+        },
+        {
+          "x": 56,
+          "y": 26
+        },
+        {
+          "x": 56,
+          "y": 34
+        },
+        {
+          "x": 51,
+          "y": 34
+        }
+      ],
+      "thickness": 0.28,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-wood-deck"
+    },
+    {
+      "id": "sl-373",
+      "storyId": "c5",
+      "name": "Puente Aéreo C sobre Laguna (SO ↔ SE)",
+      "points": [
+        {
+          "x": 27,
+          "y": 15.5
+        },
+        {
+          "x": 51,
+          "y": 15.5
+        },
+        {
+          "x": 51,
+          "y": 20.5
+        },
+        {
+          "x": 27,
+          "y": 20.5
+        }
+      ],
+      "thickness": 0.32,
+      "elevationOffset": 0,
+      "materialId": "mat-slab-wood-deck"
+    }
+  ],
+  "columns": [],
+  "beams": [
+    {
+      "id": "bm-364",
+      "storyId": "c3",
+      "start": {
+        "x": 22,
+        "y": 26
+      },
+      "end": {
+        "x": 22,
+        "y": 34
+      },
+      "width": 0.35,
+      "height": 0.45,
+      "topOffset": 3.4,
+      "materialId": "mat-steel-obsidian"
+    },
+    {
+      "id": "bm-365",
+      "storyId": "c3",
+      "start": {
+        "x": 27,
+        "y": 26
+      },
+      "end": {
+        "x": 27,
+        "y": 34
+      },
+      "width": 0.35,
+      "height": 0.45,
+      "topOffset": 3.4,
+      "materialId": "mat-steel-obsidian"
+    },
+    {
+      "id": "bm-370",
+      "storyId": "c4",
+      "start": {
+        "x": 51,
+        "y": 26
+      },
+      "end": {
+        "x": 51,
+        "y": 34
+      },
+      "width": 0.35,
+      "height": 0.45,
+      "topOffset": 3.4,
+      "materialId": "mat-steel-obsidian"
+    },
+    {
+      "id": "bm-371",
+      "storyId": "c4",
+      "start": {
+        "x": 56,
+        "y": 26
+      },
+      "end": {
+        "x": 56,
+        "y": 34
+      },
+      "width": 0.35,
+      "height": 0.45,
+      "topOffset": 3.4,
+      "materialId": "mat-steel-obsidian"
+    },
+    {
+      "id": "bm-376",
+      "storyId": "c5",
+      "start": {
+        "x": 27,
+        "y": 15.5
+      },
+      "end": {
+        "x": 51,
+        "y": 15.5
+      },
+      "width": 0.4,
+      "height": 0.5,
+      "topOffset": 3.4,
+      "materialId": "mat-gold-bronze"
+    },
+    {
+      "id": "bm-377",
+      "storyId": "c5",
+      "start": {
+        "x": 27,
+        "y": 20.5
+      },
+      "end": {
+        "x": 51,
+        "y": 20.5
+      },
+      "width": 0.4,
+      "height": 0.5,
+      "topOffset": 3.4,
+      "materialId": "mat-gold-bronze"
+    }
+  ],
+  "roofs": [
+    {
+      "id": "rf-156",
+      "storyId": "c8",
+      "name": "Cubierta Flotante Torre Norte",
+      "points": [
+        {
+          "x": 25.1,
+          "y": 32.6
+        },
+        {
+          "x": 52.9,
+          "y": 32.6
+        },
+        {
+          "x": 52.9,
+          "y": 51.4
+        },
+        {
+          "x": 25.1,
+          "y": 51.4
+        }
+      ],
+      "thickness": 0.28,
+      "slopeDeg": 0,
+      "roofType": "flat",
+      "overhang": 1.4,
+      "baseElevationOffset": 3.4,
+      "materialId": "mat-roof-white"
+    },
+    {
+      "id": "rf-267",
+      "storyId": "c6",
+      "name": "Cubierta Inclinada Torre Suroeste",
+      "points": [
+        {
+          "x": 5.9,
+          "y": 9.9
+        },
+        {
+          "x": 28.1,
+          "y": 9.9
+        },
+        {
+          "x": 28.1,
+          "y": 27.1
+        },
+        {
+          "x": 5.9,
+          "y": 27.1
+        }
+      ],
+      "thickness": 0.24,
+      "slopeDeg": 8,
+      "roofType": "shed",
+      "overhang": 1.1,
+      "baseElevationOffset": 3.4,
+      "materialId": "mat-roof-bronze"
+    },
+    {
+      "id": "rf-354",
+      "storyId": "c5",
+      "name": "Cubierta Técnica Labs Solar",
+      "points": [
+        {
+          "x": 50.1,
+          "y": 10.1
+        },
+        {
+          "x": 71.9,
+          "y": 10.1
+        },
+        {
+          "x": 71.9,
+          "y": 26.9
+        },
+        {
+          "x": 50.1,
+          "y": 26.9
+        }
+      ],
+      "thickness": 0.24,
+      "slopeDeg": 0,
+      "roofType": "flat",
+      "overhang": 0.9,
+      "baseElevationOffset": 3.4,
+      "materialId": "mat-roof-graphite"
+    },
+    {
+      "id": "rf-366",
+      "storyId": "c3",
+      "name": "Techo Puente Aéreo A",
+      "points": [
+        {
+          "x": 21.7,
+          "y": 25.7
+        },
+        {
+          "x": 27.3,
+          "y": 25.7
+        },
+        {
+          "x": 27.3,
+          "y": 34.3
+        },
+        {
+          "x": 21.7,
+          "y": 34.3
+        }
+      ],
+      "thickness": 0.2,
+      "slopeDeg": 0,
+      "roofType": "flat",
+      "overhang": 0.3,
+      "baseElevationOffset": 3.4,
+      "materialId": "mat-roof-graphite"
+    },
+    {
+      "id": "rf-372",
+      "storyId": "c4",
+      "name": "Techo Puente Aéreo B",
+      "points": [
+        {
+          "x": 50.7,
+          "y": 25.7
+        },
+        {
+          "x": 56.3,
+          "y": 25.7
+        },
+        {
+          "x": 56.3,
+          "y": 34.3
+        },
+        {
+          "x": 50.7,
+          "y": 34.3
+        }
+      ],
+      "thickness": 0.2,
+      "slopeDeg": 0,
+      "roofType": "flat",
+      "overhang": 0.3,
+      "baseElevationOffset": 3.4,
+      "materialId": "mat-roof-graphite"
+    },
+    {
+      "id": "rf-378",
+      "storyId": "c5",
+      "name": "Techo Puente Laguna C",
+      "points": [
+        {
+          "x": 26.6,
+          "y": 15.1
+        },
+        {
+          "x": 51.4,
+          "y": 15.1
+        },
+        {
+          "x": 51.4,
+          "y": 20.9
+        },
+        {
+          "x": 26.6,
+          "y": 20.9
+        }
+      ],
+      "thickness": 0.22,
+      "slopeDeg": 0,
+      "roofType": "flat",
+      "overhang": 0.4,
+      "baseElevationOffset": 3.4,
+      "materialId": "mat-roof-white"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "st-37",
+      "storyId": "c1",
+      "start": {
+        "x": 36,
+        "y": 42.9
+      },
+      "end": {
+        "x": 43.41,
+        "y": 42.9
+      },
+      "width": 1.2,
+      "riserCount": 27,
+      "treadDepth": 0.285,
+      "materialId": "mat-travertine"
+    },
+    {
+      "id": "st-54",
+      "storyId": "c2",
+      "start": {
+        "x": 36,
+        "y": 42.9
+      },
+      "end": {
+        "x": 41.7,
+        "y": 42.9
+      },
+      "width": 1.2,
+      "riserCount": 20,
+      "treadDepth": 0.3,
+      "materialId": "mat-travertine"
+    },
+    {
+      "id": "st-70",
+      "storyId": "c3",
+      "start": {
+        "x": 36,
+        "y": 42.9
+      },
+      "end": {
+        "x": 41.7,
+        "y": 42.9
+      },
+      "width": 1.2,
+      "riserCount": 20,
+      "treadDepth": 0.3,
+      "materialId": "mat-travertine"
+    },
+    {
+      "id": "st-86",
+      "storyId": "c4",
+      "start": {
+        "x": 36,
+        "y": 42.9
+      },
+      "end": {
+        "x": 41.7,
+        "y": 42.9
+      },
+      "width": 1.2,
+      "riserCount": 20,
+      "treadDepth": 0.3,
+      "materialId": "mat-travertine"
+    },
+    {
+      "id": "st-102",
+      "storyId": "c5",
+      "start": {
+        "x": 36,
+        "y": 42.9
+      },
+      "end": {
+        "x": 41.7,
+        "y": 42.9
+      },
+      "width": 1.2,
+      "riserCount": 20,
+      "treadDepth": 0.3,
+      "materialId": "mat-travertine"
+    },
+    {
+      "id": "st-118",
+      "storyId": "c6",
+      "start": {
+        "x": 36,
+        "y": 42.9
+      },
+      "end": {
+        "x": 41.7,
+        "y": 42.9
+      },
+      "width": 1.2,
+      "riserCount": 20,
+      "treadDepth": 0.3,
+      "materialId": "mat-travertine"
+    },
+    {
+      "id": "st-134",
+      "storyId": "c7",
+      "start": {
+        "x": 36,
+        "y": 42.9
+      },
+      "end": {
+        "x": 41.7,
+        "y": 42.9
+      },
+      "width": 1.2,
+      "riserCount": 20,
+      "treadDepth": 0.3,
+      "materialId": "mat-travertine"
+    },
+    {
+      "id": "st-154",
+      "storyId": "c8",
+      "start": {
+        "x": 36,
+        "y": 42.9
+      },
+      "end": {
+        "x": 41.7,
+        "y": 42.9
+      },
+      "width": 1.2,
+      "riserCount": 20,
+      "treadDepth": 0.3,
+      "materialId": "mat-travertine"
+    },
+    {
+      "id": "st-184",
+      "storyId": "c1",
+      "start": {
+        "x": 14,
+        "y": 19.4
+      },
+      "end": {
+        "x": 21.41,
+        "y": 19.4
+      },
+      "width": 1.2,
+      "riserCount": 27,
+      "treadDepth": 0.285,
+      "materialId": "mat-travertine"
+    },
+    {
+      "id": "st-201",
+      "storyId": "c2",
+      "start": {
+        "x": 14,
+        "y": 19.4
+      },
+      "end": {
+        "x": 19.7,
+        "y": 19.4
+      },
+      "width": 1.2,
+      "riserCount": 20,
+      "treadDepth": 0.3,
+      "materialId": "mat-travertine"
+    },
+    {
+      "id": "st-217",
+      "storyId": "c3",
+      "start": {
+        "x": 14,
+        "y": 19.4
+      },
+      "end": {
+        "x": 19.7,
+        "y": 19.4
+      },
+      "width": 1.2,
+      "riserCount": 20,
+      "treadDepth": 0.3,
+      "materialId": "mat-travertine"
+    },
+    {
+      "id": "st-233",
+      "storyId": "c4",
+      "start": {
+        "x": 14,
+        "y": 19.4
+      },
+      "end": {
+        "x": 19.7,
+        "y": 19.4
+      },
+      "width": 1.2,
+      "riserCount": 20,
+      "treadDepth": 0.3,
+      "materialId": "mat-travertine"
+    },
+    {
+      "id": "st-249",
+      "storyId": "c5",
+      "start": {
+        "x": 14,
+        "y": 19.4
+      },
+      "end": {
+        "x": 19.7,
+        "y": 19.4
+      },
+      "width": 1.2,
+      "riserCount": 20,
+      "treadDepth": 0.3,
+      "materialId": "mat-travertine"
+    },
+    {
+      "id": "st-265",
+      "storyId": "c6",
+      "start": {
+        "x": 14,
+        "y": 19.4
+      },
+      "end": {
+        "x": 19.7,
+        "y": 19.4
+      },
+      "width": 1.2,
+      "riserCount": 20,
+      "treadDepth": 0.3,
+      "materialId": "mat-travertine"
+    },
+    {
+      "id": "st-287",
+      "storyId": "c1",
+      "start": {
+        "x": 58,
+        "y": 19.4
+      },
+      "end": {
+        "x": 65.41,
+        "y": 19.4
+      },
+      "width": 1.2,
+      "riserCount": 27,
+      "treadDepth": 0.285,
+      "materialId": "mat-travertine"
+    },
+    {
+      "id": "st-304",
+      "storyId": "c2",
+      "start": {
+        "x": 58,
+        "y": 19.4
+      },
+      "end": {
+        "x": 63.7,
+        "y": 19.4
+      },
+      "width": 1.2,
+      "riserCount": 20,
+      "treadDepth": 0.3,
+      "materialId": "mat-travertine"
+    },
+    {
+      "id": "st-320",
+      "storyId": "c3",
+      "start": {
+        "x": 58,
+        "y": 19.4
+      },
+      "end": {
+        "x": 63.7,
+        "y": 19.4
+      },
+      "width": 1.2,
+      "riserCount": 20,
+      "treadDepth": 0.3,
+      "materialId": "mat-travertine"
+    },
+    {
+      "id": "st-336",
+      "storyId": "c4",
+      "start": {
+        "x": 58,
+        "y": 19.4
+      },
+      "end": {
+        "x": 63.7,
+        "y": 19.4
+      },
+      "width": 1.2,
+      "riserCount": 20,
+      "treadDepth": 0.3,
+      "materialId": "mat-travertine"
+    },
+    {
+      "id": "st-352",
+      "storyId": "c5",
+      "start": {
+        "x": 58,
+        "y": 19.4
+      },
+      "end": {
+        "x": 63.7,
+        "y": 19.4
+      },
+      "width": 1.2,
+      "riserCount": 20,
+      "treadDepth": 0.3,
+      "materialId": "mat-travertine"
+    }
+  ],
+  "spaces": [
+    {
+      "id": "sp-39",
+      "storyId": "c1",
+      "name": "Torre Norte I+D P1",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 24.4,
+          "y": 34.4
+        },
+        {
+          "x": 53.6,
+          "y": 34.4
+        },
+        {
+          "x": 53.6,
+          "y": 49.6
+        },
+        {
+          "x": 24.4,
+          "y": 49.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    },
+    {
+      "id": "sp-55",
+      "storyId": "c2",
+      "name": "Torre Norte I+D P2",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 24.4,
+          "y": 34.4
+        },
+        {
+          "x": 53.6,
+          "y": 34.4
+        },
+        {
+          "x": 53.6,
+          "y": 49.6
+        },
+        {
+          "x": 24.4,
+          "y": 49.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    },
+    {
+      "id": "sp-71",
+      "storyId": "c3",
+      "name": "Torre Norte I+D P3",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 24.4,
+          "y": 34.4
+        },
+        {
+          "x": 53.6,
+          "y": 34.4
+        },
+        {
+          "x": 53.6,
+          "y": 49.6
+        },
+        {
+          "x": 24.4,
+          "y": 49.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    },
+    {
+      "id": "sp-87",
+      "storyId": "c4",
+      "name": "Torre Norte I+D P4",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 24.4,
+          "y": 34.4
+        },
+        {
+          "x": 53.6,
+          "y": 34.4
+        },
+        {
+          "x": 53.6,
+          "y": 49.6
+        },
+        {
+          "x": 24.4,
+          "y": 49.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    },
+    {
+      "id": "sp-103",
+      "storyId": "c5",
+      "name": "Torre Norte I+D P5",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 24.4,
+          "y": 34.4
+        },
+        {
+          "x": 53.6,
+          "y": 34.4
+        },
+        {
+          "x": 53.6,
+          "y": 49.6
+        },
+        {
+          "x": 24.4,
+          "y": 49.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    },
+    {
+      "id": "sp-119",
+      "storyId": "c6",
+      "name": "Torre Norte I+D P6",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 24.4,
+          "y": 34.4
+        },
+        {
+          "x": 53.6,
+          "y": 34.4
+        },
+        {
+          "x": 53.6,
+          "y": 49.6
+        },
+        {
+          "x": 24.4,
+          "y": 49.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    },
+    {
+      "id": "sp-135",
+      "storyId": "c7",
+      "name": "Torre Norte I+D P7",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 26.9,
+          "y": 34.4
+        },
+        {
+          "x": 51.1,
+          "y": 34.4
+        },
+        {
+          "x": 51.1,
+          "y": 49.6
+        },
+        {
+          "x": 26.9,
+          "y": 49.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    },
+    {
+      "id": "sp-155",
+      "storyId": "c8",
+      "name": "Torre Norte I+D P8",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 26.9,
+          "y": 34.4
+        },
+        {
+          "x": 51.1,
+          "y": 34.4
+        },
+        {
+          "x": 51.1,
+          "y": 49.6
+        },
+        {
+          "x": 26.9,
+          "y": 49.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    },
+    {
+      "id": "sp-186",
+      "storyId": "c1",
+      "name": "Torre Suroeste Innovación P1",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 7.4,
+          "y": 11.4
+        },
+        {
+          "x": 26.6,
+          "y": 11.4
+        },
+        {
+          "x": 26.6,
+          "y": 25.6
+        },
+        {
+          "x": 7.4,
+          "y": 25.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    },
+    {
+      "id": "sp-202",
+      "storyId": "c2",
+      "name": "Torre Suroeste Innovación P2",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 7.4,
+          "y": 11.4
+        },
+        {
+          "x": 26.6,
+          "y": 11.4
+        },
+        {
+          "x": 26.6,
+          "y": 25.6
+        },
+        {
+          "x": 7.4,
+          "y": 25.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    },
+    {
+      "id": "sp-218",
+      "storyId": "c3",
+      "name": "Torre Suroeste Innovación P3",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 7.4,
+          "y": 11.4
+        },
+        {
+          "x": 26.6,
+          "y": 11.4
+        },
+        {
+          "x": 26.6,
+          "y": 25.6
+        },
+        {
+          "x": 7.4,
+          "y": 25.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    },
+    {
+      "id": "sp-234",
+      "storyId": "c4",
+      "name": "Torre Suroeste Innovación P4",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 7.4,
+          "y": 11.4
+        },
+        {
+          "x": 26.6,
+          "y": 11.4
+        },
+        {
+          "x": 26.6,
+          "y": 25.6
+        },
+        {
+          "x": 7.4,
+          "y": 25.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    },
+    {
+      "id": "sp-250",
+      "storyId": "c5",
+      "name": "Torre Suroeste Innovación P5",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 7.4,
+          "y": 11.4
+        },
+        {
+          "x": 26.6,
+          "y": 11.4
+        },
+        {
+          "x": 26.6,
+          "y": 25.6
+        },
+        {
+          "x": 7.4,
+          "y": 25.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    },
+    {
+      "id": "sp-266",
+      "storyId": "c6",
+      "name": "Torre Suroeste Innovación P6",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 7.4,
+          "y": 11.4
+        },
+        {
+          "x": 26.6,
+          "y": 11.4
+        },
+        {
+          "x": 26.6,
+          "y": 25.6
+        },
+        {
+          "x": 7.4,
+          "y": 25.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    },
+    {
+      "id": "sp-289",
+      "storyId": "c1",
+      "name": "Torre Sureste Labs P1",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 51.4,
+          "y": 11.4
+        },
+        {
+          "x": 70.6,
+          "y": 11.4
+        },
+        {
+          "x": 70.6,
+          "y": 25.6
+        },
+        {
+          "x": 51.4,
+          "y": 25.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    },
+    {
+      "id": "sp-305",
+      "storyId": "c2",
+      "name": "Torre Sureste Labs P2",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 51.4,
+          "y": 11.4
+        },
+        {
+          "x": 70.6,
+          "y": 11.4
+        },
+        {
+          "x": 70.6,
+          "y": 25.6
+        },
+        {
+          "x": 51.4,
+          "y": 25.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    },
+    {
+      "id": "sp-321",
+      "storyId": "c3",
+      "name": "Torre Sureste Labs P3",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 51.4,
+          "y": 11.4
+        },
+        {
+          "x": 70.6,
+          "y": 11.4
+        },
+        {
+          "x": 70.6,
+          "y": 25.6
+        },
+        {
+          "x": 51.4,
+          "y": 25.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    },
+    {
+      "id": "sp-337",
+      "storyId": "c4",
+      "name": "Torre Sureste Labs P4",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 51.4,
+          "y": 11.4
+        },
+        {
+          "x": 70.6,
+          "y": 11.4
+        },
+        {
+          "x": 70.6,
+          "y": 25.6
+        },
+        {
+          "x": 51.4,
+          "y": 25.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    },
+    {
+      "id": "sp-353",
+      "storyId": "c5",
+      "name": "Torre Sureste Labs P5",
+      "usage": "oficina",
+      "points": [
+        {
+          "x": 51.4,
+          "y": 11.4
+        },
+        {
+          "x": 70.6,
+          "y": 11.4
+        },
+        {
+          "x": 70.6,
+          "y": 25.6
+        },
+        {
+          "x": 51.4,
+          "y": 25.6
+        }
+      ],
+      "colorHex": "#E0F2FE",
+      "spaceZoneKind": "util"
+    }
+  ],
+  "curtainWalls": [
+    {
+      "id": "cw-21",
+      "storyId": "c1",
+      "start": {
+        "x": 27.8,
+        "y": 34
+      },
+      "end": {
+        "x": 50.2,
+        "y": 34
+      },
+      "height": 4.8,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-24",
+      "storyId": "c1",
+      "start": {
+        "x": 27.8,
+        "y": 50
+      },
+      "end": {
+        "x": 50.2,
+        "y": 50
+      },
+      "height": 4.8,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-27",
+      "storyId": "c1",
+      "start": {
+        "x": 24,
+        "y": 37.2
+      },
+      "end": {
+        "x": 24,
+        "y": 46.8
+      },
+      "height": 4.8,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-30",
+      "storyId": "c1",
+      "start": {
+        "x": 54,
+        "y": 37.2
+      },
+      "end": {
+        "x": 54,
+        "y": 46.8
+      },
+      "height": 4.8,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-43",
+      "storyId": "c2",
+      "start": {
+        "x": 27.8,
+        "y": 34
+      },
+      "end": {
+        "x": 50.2,
+        "y": 34
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-46",
+      "storyId": "c2",
+      "start": {
+        "x": 27.8,
+        "y": 50
+      },
+      "end": {
+        "x": 50.2,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-47",
+      "storyId": "c2",
+      "start": {
+        "x": 24,
+        "y": 34
+      },
+      "end": {
+        "x": 24,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-48",
+      "storyId": "c2",
+      "start": {
+        "x": 54,
+        "y": 34
+      },
+      "end": {
+        "x": 54,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-59",
+      "storyId": "c3",
+      "start": {
+        "x": 27.8,
+        "y": 34
+      },
+      "end": {
+        "x": 50.2,
+        "y": 34
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-62",
+      "storyId": "c3",
+      "start": {
+        "x": 27.8,
+        "y": 50
+      },
+      "end": {
+        "x": 50.2,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-63",
+      "storyId": "c3",
+      "start": {
+        "x": 24,
+        "y": 34
+      },
+      "end": {
+        "x": 24,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-64",
+      "storyId": "c3",
+      "start": {
+        "x": 54,
+        "y": 34
+      },
+      "end": {
+        "x": 54,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-75",
+      "storyId": "c4",
+      "start": {
+        "x": 27.8,
+        "y": 34
+      },
+      "end": {
+        "x": 50.2,
+        "y": 34
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-78",
+      "storyId": "c4",
+      "start": {
+        "x": 27.8,
+        "y": 50
+      },
+      "end": {
+        "x": 50.2,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-79",
+      "storyId": "c4",
+      "start": {
+        "x": 24,
+        "y": 34
+      },
+      "end": {
+        "x": 24,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-80",
+      "storyId": "c4",
+      "start": {
+        "x": 54,
+        "y": 34
+      },
+      "end": {
+        "x": 54,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-91",
+      "storyId": "c5",
+      "start": {
+        "x": 27.8,
+        "y": 34
+      },
+      "end": {
+        "x": 50.2,
+        "y": 34
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-94",
+      "storyId": "c5",
+      "start": {
+        "x": 27.8,
+        "y": 50
+      },
+      "end": {
+        "x": 50.2,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-95",
+      "storyId": "c5",
+      "start": {
+        "x": 24,
+        "y": 34
+      },
+      "end": {
+        "x": 24,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-96",
+      "storyId": "c5",
+      "start": {
+        "x": 54,
+        "y": 34
+      },
+      "end": {
+        "x": 54,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-107",
+      "storyId": "c6",
+      "start": {
+        "x": 27.8,
+        "y": 34
+      },
+      "end": {
+        "x": 50.2,
+        "y": 34
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-110",
+      "storyId": "c6",
+      "start": {
+        "x": 27.8,
+        "y": 50
+      },
+      "end": {
+        "x": 50.2,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-111",
+      "storyId": "c6",
+      "start": {
+        "x": 24,
+        "y": 34
+      },
+      "end": {
+        "x": 24,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-112",
+      "storyId": "c6",
+      "start": {
+        "x": 54,
+        "y": 34
+      },
+      "end": {
+        "x": 54,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-123",
+      "storyId": "c7",
+      "start": {
+        "x": 30.3,
+        "y": 34
+      },
+      "end": {
+        "x": 47.7,
+        "y": 34
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-126",
+      "storyId": "c7",
+      "start": {
+        "x": 30.3,
+        "y": 50
+      },
+      "end": {
+        "x": 47.7,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-127",
+      "storyId": "c7",
+      "start": {
+        "x": 26.5,
+        "y": 34
+      },
+      "end": {
+        "x": 26.5,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-128",
+      "storyId": "c7",
+      "start": {
+        "x": 51.5,
+        "y": 34
+      },
+      "end": {
+        "x": 51.5,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-143",
+      "storyId": "c8",
+      "start": {
+        "x": 30.3,
+        "y": 34
+      },
+      "end": {
+        "x": 47.7,
+        "y": 34
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-146",
+      "storyId": "c8",
+      "start": {
+        "x": 30.3,
+        "y": 50
+      },
+      "end": {
+        "x": 47.7,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-147",
+      "storyId": "c8",
+      "start": {
+        "x": 26.5,
+        "y": 34
+      },
+      "end": {
+        "x": 26.5,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-148",
+      "storyId": "c8",
+      "start": {
+        "x": 51.5,
+        "y": 34
+      },
+      "end": {
+        "x": 51.5,
+        "y": 50
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#0F172A",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-168",
+      "storyId": "c1",
+      "start": {
+        "x": 10.2,
+        "y": 11
+      },
+      "end": {
+        "x": 23.8,
+        "y": 11
+      },
+      "height": 4.8,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-171",
+      "storyId": "c1",
+      "start": {
+        "x": 10.2,
+        "y": 26
+      },
+      "end": {
+        "x": 23.8,
+        "y": 26
+      },
+      "height": 4.8,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-174",
+      "storyId": "c1",
+      "start": {
+        "x": 7,
+        "y": 14.2
+      },
+      "end": {
+        "x": 7,
+        "y": 22.8
+      },
+      "height": 4.8,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-177",
+      "storyId": "c1",
+      "start": {
+        "x": 27,
+        "y": 14.2
+      },
+      "end": {
+        "x": 27,
+        "y": 22.8
+      },
+      "height": 4.8,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-190",
+      "storyId": "c2",
+      "start": {
+        "x": 10.2,
+        "y": 11
+      },
+      "end": {
+        "x": 23.8,
+        "y": 11
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-193",
+      "storyId": "c2",
+      "start": {
+        "x": 10.2,
+        "y": 26
+      },
+      "end": {
+        "x": 23.8,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-194",
+      "storyId": "c2",
+      "start": {
+        "x": 7,
+        "y": 11
+      },
+      "end": {
+        "x": 7,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-195",
+      "storyId": "c2",
+      "start": {
+        "x": 27,
+        "y": 11
+      },
+      "end": {
+        "x": 27,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-206",
+      "storyId": "c3",
+      "start": {
+        "x": 10.2,
+        "y": 11
+      },
+      "end": {
+        "x": 23.8,
+        "y": 11
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-209",
+      "storyId": "c3",
+      "start": {
+        "x": 10.2,
+        "y": 26
+      },
+      "end": {
+        "x": 23.8,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-210",
+      "storyId": "c3",
+      "start": {
+        "x": 7,
+        "y": 11
+      },
+      "end": {
+        "x": 7,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-211",
+      "storyId": "c3",
+      "start": {
+        "x": 27,
+        "y": 11
+      },
+      "end": {
+        "x": 27,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-222",
+      "storyId": "c4",
+      "start": {
+        "x": 10.2,
+        "y": 11
+      },
+      "end": {
+        "x": 23.8,
+        "y": 11
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-225",
+      "storyId": "c4",
+      "start": {
+        "x": 10.2,
+        "y": 26
+      },
+      "end": {
+        "x": 23.8,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-226",
+      "storyId": "c4",
+      "start": {
+        "x": 7,
+        "y": 11
+      },
+      "end": {
+        "x": 7,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-227",
+      "storyId": "c4",
+      "start": {
+        "x": 27,
+        "y": 11
+      },
+      "end": {
+        "x": 27,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-238",
+      "storyId": "c5",
+      "start": {
+        "x": 10.2,
+        "y": 11
+      },
+      "end": {
+        "x": 23.8,
+        "y": 11
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-241",
+      "storyId": "c5",
+      "start": {
+        "x": 10.2,
+        "y": 26
+      },
+      "end": {
+        "x": 23.8,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-242",
+      "storyId": "c5",
+      "start": {
+        "x": 7,
+        "y": 11
+      },
+      "end": {
+        "x": 7,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-243",
+      "storyId": "c5",
+      "start": {
+        "x": 27,
+        "y": 11
+      },
+      "end": {
+        "x": 27,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-254",
+      "storyId": "c6",
+      "start": {
+        "x": 10.2,
+        "y": 11
+      },
+      "end": {
+        "x": 23.8,
+        "y": 11
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-257",
+      "storyId": "c6",
+      "start": {
+        "x": 10.2,
+        "y": 26
+      },
+      "end": {
+        "x": 23.8,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-258",
+      "storyId": "c6",
+      "start": {
+        "x": 7,
+        "y": 11
+      },
+      "end": {
+        "x": 7,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-259",
+      "storyId": "c6",
+      "start": {
+        "x": 27,
+        "y": 11
+      },
+      "end": {
+        "x": 27,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#F59E0B"
+    },
+    {
+      "id": "cw-271",
+      "storyId": "c1",
+      "start": {
+        "x": 54.2,
+        "y": 11
+      },
+      "end": {
+        "x": 67.8,
+        "y": 11
+      },
+      "height": 4.8,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-274",
+      "storyId": "c1",
+      "start": {
+        "x": 54.2,
+        "y": 26
+      },
+      "end": {
+        "x": 67.8,
+        "y": 26
+      },
+      "height": 4.8,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-277",
+      "storyId": "c1",
+      "start": {
+        "x": 51,
+        "y": 14.2
+      },
+      "end": {
+        "x": 51,
+        "y": 22.8
+      },
+      "height": 4.8,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-280",
+      "storyId": "c1",
+      "start": {
+        "x": 71,
+        "y": 14.2
+      },
+      "end": {
+        "x": 71,
+        "y": 22.8
+      },
+      "height": 4.8,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-293",
+      "storyId": "c2",
+      "start": {
+        "x": 54.2,
+        "y": 11
+      },
+      "end": {
+        "x": 67.8,
+        "y": 11
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-296",
+      "storyId": "c2",
+      "start": {
+        "x": 54.2,
+        "y": 26
+      },
+      "end": {
+        "x": 67.8,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-297",
+      "storyId": "c2",
+      "start": {
+        "x": 51,
+        "y": 11
+      },
+      "end": {
+        "x": 51,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-298",
+      "storyId": "c2",
+      "start": {
+        "x": 71,
+        "y": 11
+      },
+      "end": {
+        "x": 71,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-309",
+      "storyId": "c3",
+      "start": {
+        "x": 54.2,
+        "y": 11
+      },
+      "end": {
+        "x": 67.8,
+        "y": 11
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-312",
+      "storyId": "c3",
+      "start": {
+        "x": 54.2,
+        "y": 26
+      },
+      "end": {
+        "x": 67.8,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-313",
+      "storyId": "c3",
+      "start": {
+        "x": 51,
+        "y": 11
+      },
+      "end": {
+        "x": 51,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-314",
+      "storyId": "c3",
+      "start": {
+        "x": 71,
+        "y": 11
+      },
+      "end": {
+        "x": 71,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-325",
+      "storyId": "c4",
+      "start": {
+        "x": 54.2,
+        "y": 11
+      },
+      "end": {
+        "x": 67.8,
+        "y": 11
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-328",
+      "storyId": "c4",
+      "start": {
+        "x": 54.2,
+        "y": 26
+      },
+      "end": {
+        "x": 67.8,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-329",
+      "storyId": "c4",
+      "start": {
+        "x": 51,
+        "y": 11
+      },
+      "end": {
+        "x": 51,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-330",
+      "storyId": "c4",
+      "start": {
+        "x": 71,
+        "y": 11
+      },
+      "end": {
+        "x": 71,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-341",
+      "storyId": "c5",
+      "start": {
+        "x": 54.2,
+        "y": 11
+      },
+      "end": {
+        "x": 67.8,
+        "y": 11
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-344",
+      "storyId": "c5",
+      "start": {
+        "x": 54.2,
+        "y": 26
+      },
+      "end": {
+        "x": 67.8,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-345",
+      "storyId": "c5",
+      "start": {
+        "x": 51,
+        "y": 11
+      },
+      "end": {
+        "x": 51,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-346",
+      "storyId": "c5",
+      "start": {
+        "x": 71,
+        "y": 11
+      },
+      "end": {
+        "x": 71,
+        "y": 26
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2.5,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-362",
+      "storyId": "c3",
+      "start": {
+        "x": 22,
+        "y": 26
+      },
+      "end": {
+        "x": 22,
+        "y": 34
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 1.6,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#38BDF8"
+    },
+    {
+      "id": "cw-363",
+      "storyId": "c3",
+      "start": {
+        "x": 27,
+        "y": 26
+      },
+      "end": {
+        "x": 27,
+        "y": 34
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 1.6,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#38BDF8"
+    },
+    {
+      "id": "cw-368",
+      "storyId": "c4",
+      "start": {
+        "x": 51,
+        "y": 26
+      },
+      "end": {
+        "x": 51,
+        "y": 34
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 1.6,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-369",
+      "storyId": "c4",
+      "start": {
+        "x": 56,
+        "y": 26
+      },
+      "end": {
+        "x": 56,
+        "y": 34
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 1.6,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#06B6D4"
+    },
+    {
+      "id": "cw-374",
+      "storyId": "c5",
+      "start": {
+        "x": 27,
+        "y": 15.5
+      },
+      "end": {
+        "x": 51,
+        "y": 15.5
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#0EA5E9"
+    },
+    {
+      "id": "cw-375",
+      "storyId": "c5",
+      "start": {
+        "x": 27,
+        "y": 20.5
+      },
+      "end": {
+        "x": 51,
+        "y": 20.5
+      },
+      "height": 3.4,
+      "baseOffset": 0,
+      "thickness": 0.14,
+      "mullionSpacing": 2,
+      "transomSpacing": 1.7,
+      "frameColor": "#C59B5F",
+      "glassColor": "#0EA5E9"
+    }
+  ],
+  "railings": [
+    {
+      "id": "rl-138",
+      "storyId": "c7",
+      "start": {
+        "x": 24.1,
+        "y": 34.1
+      },
+      "end": {
+        "x": 24.1,
+        "y": 49.9
+      },
+      "height": 1.05,
+      "baseOffset": 0,
+      "style": "glass",
+      "postSpacing": 1.5,
+      "colorHex": "#0EA5E9"
+    },
+    {
+      "id": "rl-139",
+      "storyId": "c7",
+      "start": {
+        "x": 53.9,
+        "y": 34.1
+      },
+      "end": {
+        "x": 53.9,
+        "y": 49.9
+      },
+      "height": 1.05,
+      "baseOffset": 0,
+      "style": "glass",
+      "postSpacing": 1.5,
+      "colorHex": "#0EA5E9"
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "dm-391",
+      "storyId": "c1",
+      "start": {
+        "x": 7,
+        "y": 50
+      },
+      "end": {
+        "x": 71,
+        "y": 50
+      },
+      "offset": 2.5
+    },
+    {
+      "id": "dm-392",
+      "storyId": "c1",
+      "start": {
+        "x": 71,
+        "y": 11
+      },
+      "end": {
+        "x": 71,
+        "y": 50
+      },
+      "offset": 2.5
+    }
+  ],
+  "gridAxes": [
+    {
+      "id": "ax-382",
+      "label": "A",
+      "start": {
+        "x": 7,
+        "y": -2
+      },
+      "end": {
+        "x": 7,
+        "y": 58
+      }
+    },
+    {
+      "id": "ax-383",
+      "label": "B",
+      "start": {
+        "x": 24,
+        "y": -2
+      },
+      "end": {
+        "x": 24,
+        "y": 58
+      }
+    },
+    {
+      "id": "ax-384",
+      "label": "C",
+      "start": {
+        "x": 39,
+        "y": -2
+      },
+      "end": {
+        "x": 39,
+        "y": 58
+      }
+    },
+    {
+      "id": "ax-385",
+      "label": "D",
+      "start": {
+        "x": 54,
+        "y": -2
+      },
+      "end": {
+        "x": 54,
+        "y": 58
+      }
+    },
+    {
+      "id": "ax-386",
+      "label": "E",
+      "start": {
+        "x": 71,
+        "y": -2
+      },
+      "end": {
+        "x": 71,
+        "y": 58
+      }
+    },
+    {
+      "id": "ax-387",
+      "label": "1",
+      "start": {
+        "x": -2,
+        "y": 11
+      },
+      "end": {
+        "x": 80,
+        "y": 11
+      }
+    },
+    {
+      "id": "ax-388",
+      "label": "2",
+      "start": {
+        "x": -2,
+        "y": 26
+      },
+      "end": {
+        "x": 80,
+        "y": 26
+      }
+    },
+    {
+      "id": "ax-389",
+      "label": "3",
+      "start": {
+        "x": -2,
+        "y": 34
+      },
+      "end": {
+        "x": 80,
+        "y": 34
+      }
+    },
+    {
+      "id": "ax-390",
+      "label": "4",
+      "start": {
+        "x": -2,
+        "y": 50
+      },
+      "end": {
+        "x": 80,
+        "y": 50
+      }
+    }
+  ],
+  "objects": [
+    {
+      "id": "ob-8",
+      "storyId": "c1",
+      "templateId": "ext-pergola-bioclimatic-6x4",
+      "name": "Pérgola Plaza Campus",
+      "category": "exterior",
+      "visualKind": "pergola",
+      "position": {
+        "x": 39,
+        "y": 25.7
+      },
+      "elevation": 0.05,
+      "width": 8,
+      "depth": 3.6,
+      "height": 2.8,
+      "rotation": 0,
+      "primaryColor": "#9A5B25",
+      "secondaryColor": "#0F172A"
+    },
+    {
+      "id": "ob-9",
+      "storyId": "c1",
+      "templateId": "mep-ev-totem-dc50",
+      "name": "Cargador EV Campus 1",
+      "category": "mep",
+      "visualKind": "evCharger",
+      "position": {
+        "x": 32,
+        "y": 4.5
+      },
+      "elevation": 0.05,
+      "width": 0.72,
+      "depth": 0.52,
+      "height": 1.82,
+      "rotation": 0,
+      "primaryColor": "#0F172A",
+      "secondaryColor": "#10B981"
+    },
+    {
+      "id": "ob-10",
+      "storyId": "c1",
+      "templateId": "mep-ev-totem-dc50",
+      "name": "Cargador EV Campus 2",
+      "category": "mep",
+      "visualKind": "evCharger",
+      "position": {
+        "x": 36.5,
+        "y": 4.5
+      },
+      "elevation": 0.05,
+      "width": 0.72,
+      "depth": 0.52,
+      "height": 1.82,
+      "rotation": 0,
+      "primaryColor": "#0F172A",
+      "secondaryColor": "#10B981"
+    },
+    {
+      "id": "ob-11",
+      "storyId": "c1",
+      "templateId": "mep-ev-totem-dc50",
+      "name": "Cargador EV Campus 3",
+      "category": "mep",
+      "visualKind": "evCharger",
+      "position": {
+        "x": 41,
+        "y": 4.5
+      },
+      "elevation": 0.05,
+      "width": 0.72,
+      "depth": 0.52,
+      "height": 1.82,
+      "rotation": 0,
+      "primaryColor": "#0F172A",
+      "secondaryColor": "#10B981"
+    },
+    {
+      "id": "ob-12",
+      "storyId": "c1",
+      "templateId": "mep-ev-totem-dc50",
+      "name": "Cargador EV Campus 4",
+      "category": "mep",
+      "visualKind": "evCharger",
+      "position": {
+        "x": 45.5,
+        "y": 4.5
+      },
+      "elevation": 0.05,
+      "width": 0.72,
+      "depth": 0.52,
+      "height": 1.82,
+      "rotation": 0,
+      "primaryColor": "#0F172A",
+      "secondaryColor": "#10B981"
+    },
+    {
+      "id": "ob-13",
+      "storyId": "c1",
+      "templateId": "ext-street-lamp-4m",
+      "name": "Luminaria Campus LED",
+      "category": "exterior",
+      "visualKind": "streetLamp",
+      "position": {
+        "x": 16,
+        "y": 9.8
+      },
+      "elevation": 0.05,
+      "width": 0.7,
+      "depth": 0.4,
+      "height": 4.4,
+      "rotation": 0,
+      "primaryColor": "#0F172A",
+      "secondaryColor": "#FEF08A"
+    },
+    {
+      "id": "ob-14",
+      "storyId": "c1",
+      "templateId": "ext-street-lamp-4m",
+      "name": "Luminaria Campus LED",
+      "category": "exterior",
+      "visualKind": "streetLamp",
+      "position": {
+        "x": 28,
+        "y": 9.8
+      },
+      "elevation": 0.05,
+      "width": 0.7,
+      "depth": 0.4,
+      "height": 4.4,
+      "rotation": 0,
+      "primaryColor": "#0F172A",
+      "secondaryColor": "#FEF08A"
+    },
+    {
+      "id": "ob-15",
+      "storyId": "c1",
+      "templateId": "ext-street-lamp-4m",
+      "name": "Luminaria Campus LED",
+      "category": "exterior",
+      "visualKind": "streetLamp",
+      "position": {
+        "x": 39,
+        "y": 9.8
+      },
+      "elevation": 0.05,
+      "width": 0.7,
+      "depth": 0.4,
+      "height": 4.4,
+      "rotation": 0,
+      "primaryColor": "#0F172A",
+      "secondaryColor": "#FEF08A"
+    },
+    {
+      "id": "ob-16",
+      "storyId": "c1",
+      "templateId": "ext-street-lamp-4m",
+      "name": "Luminaria Campus LED",
+      "category": "exterior",
+      "visualKind": "streetLamp",
+      "position": {
+        "x": 50,
+        "y": 9.8
+      },
+      "elevation": 0.05,
+      "width": 0.7,
+      "depth": 0.4,
+      "height": 4.4,
+      "rotation": 0,
+      "primaryColor": "#0F172A",
+      "secondaryColor": "#FEF08A"
+    },
+    {
+      "id": "ob-17",
+      "storyId": "c1",
+      "templateId": "ext-street-lamp-4m",
+      "name": "Luminaria Campus LED",
+      "category": "exterior",
+      "visualKind": "streetLamp",
+      "position": {
+        "x": 62,
+        "y": 9.8
+      },
+      "elevation": 0.05,
+      "width": 0.7,
+      "depth": 0.4,
+      "height": 4.4,
+      "rotation": 0,
+      "primaryColor": "#0F172A",
+      "secondaryColor": "#FEF08A"
+    },
+    {
+      "id": "ob-38",
+      "storyId": "c1",
+      "templateId": "str-elevator-panoramic",
+      "name": "Ascensor Torre Norte I+D P1",
+      "category": "estructura",
+      "visualKind": "elevator",
+      "position": {
+        "x": 41.1,
+        "y": 41.4
+      },
+      "elevation": 0.03,
+      "width": 1.7,
+      "depth": 1.7,
+      "height": 2.5,
+      "rotation": 0,
+      "primaryColor": "#1E293B",
+      "secondaryColor": "#38BDF8"
+    },
+    {
+      "id": "ob-157",
+      "storyId": "c8",
+      "templateId": "mep-solar-bifacial-650w",
+      "name": "Panel Solar Campus Norte 1",
+      "category": "mep",
+      "visualKind": "solarPanel",
+      "position": {
+        "x": 29,
+        "y": 42
+      },
+      "elevation": 3.68,
+      "width": 1.4,
+      "depth": 2.2,
+      "height": 0.5,
+      "rotation": 0,
+      "primaryColor": "#172554",
+      "secondaryColor": "#C59B5F"
+    },
+    {
+      "id": "ob-158",
+      "storyId": "c8",
+      "templateId": "mep-solar-bifacial-650w",
+      "name": "Panel Solar Campus Norte 2",
+      "category": "mep",
+      "visualKind": "solarPanel",
+      "position": {
+        "x": 31.8,
+        "y": 42
+      },
+      "elevation": 3.68,
+      "width": 1.4,
+      "depth": 2.2,
+      "height": 0.5,
+      "rotation": 0,
+      "primaryColor": "#172554",
+      "secondaryColor": "#C59B5F"
+    },
+    {
+      "id": "ob-159",
+      "storyId": "c8",
+      "templateId": "mep-solar-bifacial-650w",
+      "name": "Panel Solar Campus Norte 3",
+      "category": "mep",
+      "visualKind": "solarPanel",
+      "position": {
+        "x": 34.6,
+        "y": 42
+      },
+      "elevation": 3.68,
+      "width": 1.4,
+      "depth": 2.2,
+      "height": 0.5,
+      "rotation": 0,
+      "primaryColor": "#172554",
+      "secondaryColor": "#C59B5F"
+    },
+    {
+      "id": "ob-160",
+      "storyId": "c8",
+      "templateId": "mep-solar-bifacial-650w",
+      "name": "Panel Solar Campus Norte 4",
+      "category": "mep",
+      "visualKind": "solarPanel",
+      "position": {
+        "x": 37.4,
+        "y": 42
+      },
+      "elevation": 3.68,
+      "width": 1.4,
+      "depth": 2.2,
+      "height": 0.5,
+      "rotation": 0,
+      "primaryColor": "#172554",
+      "secondaryColor": "#C59B5F"
+    },
+    {
+      "id": "ob-161",
+      "storyId": "c8",
+      "templateId": "mep-solar-bifacial-650w",
+      "name": "Panel Solar Campus Norte 5",
+      "category": "mep",
+      "visualKind": "solarPanel",
+      "position": {
+        "x": 40.2,
+        "y": 42
+      },
+      "elevation": 3.68,
+      "width": 1.4,
+      "depth": 2.2,
+      "height": 0.5,
+      "rotation": 0,
+      "primaryColor": "#172554",
+      "secondaryColor": "#C59B5F"
+    },
+    {
+      "id": "ob-162",
+      "storyId": "c8",
+      "templateId": "mep-solar-bifacial-650w",
+      "name": "Panel Solar Campus Norte 6",
+      "category": "mep",
+      "visualKind": "solarPanel",
+      "position": {
+        "x": 43,
+        "y": 42
+      },
+      "elevation": 3.68,
+      "width": 1.4,
+      "depth": 2.2,
+      "height": 0.5,
+      "rotation": 0,
+      "primaryColor": "#172554",
+      "secondaryColor": "#C59B5F"
+    },
+    {
+      "id": "ob-163",
+      "storyId": "c8",
+      "templateId": "mep-solar-bifacial-650w",
+      "name": "Panel Solar Campus Norte 7",
+      "category": "mep",
+      "visualKind": "solarPanel",
+      "position": {
+        "x": 45.8,
+        "y": 42
+      },
+      "elevation": 3.68,
+      "width": 1.4,
+      "depth": 2.2,
+      "height": 0.5,
+      "rotation": 0,
+      "primaryColor": "#172554",
+      "secondaryColor": "#C59B5F"
+    },
+    {
+      "id": "ob-164",
+      "storyId": "c8",
+      "templateId": "mep-solar-bifacial-650w",
+      "name": "Panel Solar Campus Norte 8",
+      "category": "mep",
+      "visualKind": "solarPanel",
+      "position": {
+        "x": 48.6,
+        "y": 42
+      },
+      "elevation": 3.68,
+      "width": 1.4,
+      "depth": 2.2,
+      "height": 0.5,
+      "rotation": 0,
+      "primaryColor": "#172554",
+      "secondaryColor": "#C59B5F"
+    },
+    {
+      "id": "ob-185",
+      "storyId": "c1",
+      "templateId": "str-elevator-panoramic",
+      "name": "Ascensor Torre Suroeste Innovación P1",
+      "category": "estructura",
+      "visualKind": "elevator",
+      "position": {
+        "x": 19.1,
+        "y": 17.9
+      },
+      "elevation": 0.03,
+      "width": 1.7,
+      "depth": 1.7,
+      "height": 2.5,
+      "rotation": 0,
+      "primaryColor": "#1E293B",
+      "secondaryColor": "#38BDF8"
+    },
+    {
+      "id": "ob-288",
+      "storyId": "c1",
+      "templateId": "str-elevator-panoramic",
+      "name": "Ascensor Torre Sureste Labs P1",
+      "category": "estructura",
+      "visualKind": "elevator",
+      "position": {
+        "x": 63.1,
+        "y": 17.9
+      },
+      "elevation": 0.03,
+      "width": 1.7,
+      "depth": 1.7,
+      "height": 2.5,
+      "rotation": 0,
+      "primaryColor": "#1E293B",
+      "secondaryColor": "#38BDF8"
+    },
+    {
+      "id": "ob-355",
+      "storyId": "c5",
+      "templateId": "mep-solar-bifacial-650w",
+      "name": "Panel Solar Labs 1",
+      "category": "mep",
+      "visualKind": "solarPanel",
+      "position": {
+        "x": 54,
+        "y": 18.5
+      },
+      "elevation": 3.68,
+      "width": 1.4,
+      "depth": 2.2,
+      "height": 0.5,
+      "rotation": 0,
+      "primaryColor": "#172554",
+      "secondaryColor": "#C59B5F"
+    },
+    {
+      "id": "ob-356",
+      "storyId": "c5",
+      "templateId": "mep-solar-bifacial-650w",
+      "name": "Panel Solar Labs 2",
+      "category": "mep",
+      "visualKind": "solarPanel",
+      "position": {
+        "x": 56.8,
+        "y": 18.5
+      },
+      "elevation": 3.68,
+      "width": 1.4,
+      "depth": 2.2,
+      "height": 0.5,
+      "rotation": 0,
+      "primaryColor": "#172554",
+      "secondaryColor": "#C59B5F"
+    },
+    {
+      "id": "ob-357",
+      "storyId": "c5",
+      "templateId": "mep-solar-bifacial-650w",
+      "name": "Panel Solar Labs 3",
+      "category": "mep",
+      "visualKind": "solarPanel",
+      "position": {
+        "x": 59.6,
+        "y": 18.5
+      },
+      "elevation": 3.68,
+      "width": 1.4,
+      "depth": 2.2,
+      "height": 0.5,
+      "rotation": 0,
+      "primaryColor": "#172554",
+      "secondaryColor": "#C59B5F"
+    },
+    {
+      "id": "ob-358",
+      "storyId": "c5",
+      "templateId": "mep-solar-bifacial-650w",
+      "name": "Panel Solar Labs 4",
+      "category": "mep",
+      "visualKind": "solarPanel",
+      "position": {
+        "x": 62.4,
+        "y": 18.5
+      },
+      "elevation": 3.68,
+      "width": 1.4,
+      "depth": 2.2,
+      "height": 0.5,
+      "rotation": 0,
+      "primaryColor": "#172554",
+      "secondaryColor": "#C59B5F"
+    },
+    {
+      "id": "ob-359",
+      "storyId": "c5",
+      "templateId": "mep-solar-bifacial-650w",
+      "name": "Panel Solar Labs 5",
+      "category": "mep",
+      "visualKind": "solarPanel",
+      "position": {
+        "x": 65.2,
+        "y": 18.5
+      },
+      "elevation": 3.68,
+      "width": 1.4,
+      "depth": 2.2,
+      "height": 0.5,
+      "rotation": 0,
+      "primaryColor": "#172554",
+      "secondaryColor": "#C59B5F"
+    },
+    {
+      "id": "ob-360",
+      "storyId": "c5",
+      "templateId": "mep-solar-bifacial-650w",
+      "name": "Panel Solar Labs 6",
+      "category": "mep",
+      "visualKind": "solarPanel",
+      "position": {
+        "x": 68,
+        "y": 18.5
+      },
+      "elevation": 3.68,
+      "width": 1.4,
+      "depth": 2.2,
+      "height": 0.5,
+      "rotation": 0,
+      "primaryColor": "#172554",
+      "secondaryColor": "#C59B5F"
+    },
+    {
+      "id": "ob-379",
+      "storyId": "c1",
+      "templateId": "hotel-reception-desk",
+      "name": "Recepción Torre Norte",
+      "category": "comercial",
+      "visualKind": "kitchenIsland",
+      "position": {
+        "x": 39,
+        "y": 36.8
+      },
+      "elevation": 0.04,
+      "width": 4,
+      "depth": 0.9,
+      "height": 1.12,
+      "rotation": 0,
+      "primaryColor": "#F8FAFC",
+      "secondaryColor": "#0EA5E9"
+    },
+    {
+      "id": "ob-380",
+      "storyId": "c1",
+      "templateId": "str-rack-pallet-270",
+      "name": "Rack Data Center Labs 1",
+      "category": "estructura",
+      "visualKind": "rack",
+      "position": {
+        "x": 66,
+        "y": 18
+      },
+      "elevation": 0.04,
+      "width": 2.2,
+      "depth": 0.85,
+      "height": 2.2,
+      "rotation": 0,
+      "primaryColor": "#0F172A",
+      "secondaryColor": "#06B6D4"
+    },
+    {
+      "id": "ob-381",
+      "storyId": "c1",
+      "templateId": "str-rack-pallet-270",
+      "name": "Rack Data Center Labs 2",
+      "category": "estructura",
+      "visualKind": "rack",
+      "position": {
+        "x": 66,
+        "y": 20.5
+      },
+      "elevation": 0.04,
+      "width": 2.2,
+      "depth": 0.85,
+      "height": 2.2,
+      "rotation": 0,
+      "primaryColor": "#0F172A",
+      "secondaryColor": "#06B6D4"
+    }
+  ],
+  "sectionLines": [
+    {
+      "id": "sc-393",
+      "name": "Corte Longitudinal A-A' (Laguna + Puente C + Torre Norte)",
+      "label": "A",
+      "start": {
+        "x": 39,
+        "y": 2
+      },
+      "end": {
+        "x": 39,
+        "y": 54
+      },
+      "depth": 32,
+      "flipDirection": false
+    },
+    {
+      "id": "sc-394",
+      "name": "Corte Transversal B-B' (Puente Aéreo sobre Laguna)",
+      "label": "B",
+      "start": {
+        "x": 3,
+        "y": 18
+      },
+      "end": {
+        "x": 75,
+        "y": 18
+      },
+      "depth": 28,
+      "flipDirection": false
+    }
+  ]
+}
